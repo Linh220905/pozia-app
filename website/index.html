@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pozia — Trợ lý tạo dáng chụp ảnh</title>
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <style>
+    :root { --bg: #FDF9FA; --ink: #1E1216; --muted: #7A6D71; --wine: #6B142F; --card: #F5EFF1; --border: #E8DFE2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 24px; }
+    header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 56px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 20px; }
+    .brand img { width: 40px; height: 40px; border-radius: 10px; }
+    nav { display: flex; gap: 20px; font-size: 14px; font-weight: 600; }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    h1 { font-size: 42px; line-height: 1.15; letter-spacing: -1px; margin: 0 0 16px; }
+    .accent { color: var(--wine); font-style: italic; }
+    .lead { font-size: 18px; color: var(--muted); margin: 0 0 36px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 48px; }
+    .card { background: var(--card); border-radius: 20px; padding: 22px; }
+    .card h3 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    footer { border-top: 1px solid var(--border); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13.5px; color: var(--muted); }
+    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">
+        <img src="/logo.png" alt="Pozia Logo" />
+        <span>Pozia</span>
+      </a>
+      <nav>
+        <a href="/privacy">Bảo mật</a>
+        <a href="/terms">Điều khoản</a>
+        <a href="/support">Hỗ trợ</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Không phải do bạn.<br />Là do <span class="accent">dáng chụp.</span></h1>
+      <p class="lead">
+        Pozia là ứng dụng hướng dẫn tạo dáng trực tiếp trên camera với hơn 200+ dáng ma-nơ-canh tách nền,
+        đèn Ring Light và bộ lọc màu Studio — hoạt động 100% riêng tư trên thiết bị của bạn.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>200+ Dáng Ma-nơ-canh</h3>
+          <p>Đầy đủ chủ đề Du lịch, Quán Cafe, Đường phố, Chụp gương, Cặp đôi cho cả Nữ và Nam.</p>
+        </div>
+        <div class="card">
+          <h3>Khung ngắm trực tiếp</h3>
+          <p>Phóng to, di chuyển, lật đối xứng và hẹn giờ thông minh ngay trên màn hình camera.</p>
+        </div>
+        <div class="card">
+          <h3>100% Riêng tư Offline</h3>
+          <p>Toàn bộ ảnh chụp được lưu trực tiếp vào thư viện điện thoại, không tải lên máy chủ.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 Pozia. All rights reserved.</span>
+      <div style="display:flex;gap:16px;">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+        <a href="/support">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

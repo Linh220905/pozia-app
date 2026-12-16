@@ -1,0 +1,506 @@
+[
+  {
+    "id": "pinterest_curated_v2/cafe_bistro/C2_parisian_croissant",
+    "category": "cafe_bistro",
+    "stem": "C2_parisian_croissant",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C2_parisian_croissant_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C2_parisian_croissant_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/cafe_bistro/C3_eiffel_balcony_espresso",
+    "category": "cafe_bistro",
+    "stem": "C3_eiffel_balcony_espresso",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C3_eiffel_balcony_espresso_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C3_eiffel_balcony_espresso_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/cafe_bistro/C4_candlelit_wine_candid",
+    "category": "cafe_bistro",
+    "stem": "C4_candlelit_wine_candid",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C4_candlelit_wine_candid_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C4_candlelit_wine_candid_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/cafe_bistro/C5_grand_brasserie_chin",
+    "category": "cafe_bistro",
+    "stem": "C5_grand_brasserie_chin",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C5_grand_brasserie_chin_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_bistro/C5_grand_brasserie_chin_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/city_editorial/E1_stone_colonnade",
+    "category": "city_editorial",
+    "stem": "E1_stone_colonnade",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/city_editorial/E1_stone_colonnade_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/city_editorial/E1_stone_colonnade_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/city_editorial/E2_seine_yacht_eiffel",
+    "category": "city_editorial",
+    "stem": "E2_seine_yacht_eiffel",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/city_editorial/E2_seine_yacht_eiffel_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/city_editorial/E2_seine_yacht_eiffel_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/city_editorial/E3_parisian_rooftop",
+    "category": "city_editorial",
+    "stem": "E3_parisian_rooftop",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/city_editorial/E3_parisian_rooftop_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/city_editorial/E3_parisian_rooftop_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/couple_cinematic/P1_trocadero_steps_eiffel",
+    "category": "couple_cinematic",
+    "stem": "P1_trocadero_steps_eiffel",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple_cinematic/P1_trocadero_steps_eiffel_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple_cinematic/P1_trocadero_steps_eiffel_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/couple_cinematic/P3_amalfi_sunset_balcony",
+    "category": "couple_cinematic",
+    "stem": "P3_amalfi_sunset_balcony",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple_cinematic/P3_amalfi_sunset_balcony_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple_cinematic/P3_amalfi_sunset_balcony_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/couple_cinematic/P4_lake_como_balustrade",
+    "category": "couple_cinematic",
+    "stem": "P4_lake_como_balustrade",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple_cinematic/P4_lake_como_balustrade_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple_cinematic/P4_lake_como_balustrade_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/mirror_luxury/M2_gilded_suite_mirror",
+    "category": "mirror_luxury",
+    "stem": "M2_gilded_suite_mirror",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_luxury/M2_gilded_suite_mirror_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_luxury/M2_gilded_suite_mirror_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/mirror_luxury/M3_gold_arched_resort",
+    "category": "mirror_luxury",
+    "stem": "M3_gold_arched_resort",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_luxury/M3_gold_arched_resort_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_luxury/M3_gold_arched_resort_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/travel_scenic/T2_matterhorn_snow",
+    "category": "travel_scenic",
+    "stem": "T2_matterhorn_snow",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T2_matterhorn_snow_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T2_matterhorn_snow_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/travel_scenic/T3_santorini_caldera",
+    "category": "travel_scenic",
+    "stem": "T3_santorini_caldera",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T3_santorini_caldera_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T3_santorini_caldera_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/travel_scenic/T6_seine_eiffel_dusk",
+    "category": "travel_scenic",
+    "stem": "T6_seine_eiffel_dusk",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T6_seine_eiffel_dusk_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T6_seine_eiffel_dusk_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/travel_scenic/T7_positano_steps",
+    "category": "travel_scenic",
+    "stem": "T7_positano_steps",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T7_positano_steps_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_scenic/T7_positano_steps_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/vietnam/V1_vn_patio_cafe",
+    "category": "vietnam",
+    "stem": "V1_vn_patio_cafe",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V1_vn_patio_cafe_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V1_vn_patio_cafe_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/vietnam/V3_alley_coffee_bench",
+    "category": "vietnam",
+    "stem": "V3_alley_coffee_bench",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V3_alley_coffee_bench_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V3_alley_coffee_bench_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/vietnam/V5_candlelit_stone_dining",
+    "category": "vietnam",
+    "stem": "V5_candlelit_stone_dining",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V5_candlelit_stone_dining_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V5_candlelit_stone_dining_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/vietnam/V7_dalat_misty_back",
+    "category": "vietnam",
+    "stem": "V7_dalat_misty_back",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V7_dalat_misty_back_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V7_dalat_misty_back_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v2/vietnam/V9_phuquoc_sunset_arch",
+    "category": "vietnam",
+    "stem": "V9_phuquoc_sunset_arch",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V9_phuquoc_sunset_arch_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/vietnam/V9_phuquoc_sunset_arch_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/gym_pilates/G5_tennis_seated_racket",
+    "category": "gym_pilates",
+    "stem": "G5_tennis_seated_racket",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_pilates/G5_tennis_seated_racket_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_pilates/G5_tennis_seated_racket_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/outdoor_nature/OD2_canola_meadow_cam",
+    "category": "outdoor_nature",
+    "stem": "OD2_canola_meadow_cam",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD2_canola_meadow_cam_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD2_canola_meadow_cam_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/outdoor_nature/OD3_flower_field_lean",
+    "category": "outdoor_nature",
+    "stem": "OD3_flower_field_lean",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD3_flower_field_lean_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD3_flower_field_lean_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/outdoor_nature/OD4_meadow_lookback",
+    "category": "outdoor_nature",
+    "stem": "OD4_meadow_lookback",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD4_meadow_lookback_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD4_meadow_lookback_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/outdoor_nature/OD5_forest_pine_lake",
+    "category": "outdoor_nature",
+    "stem": "OD5_forest_pine_lake",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD5_forest_pine_lake_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_nature/OD5_forest_pine_lake_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/selfie/SF1_half_heart_cheek",
+    "category": "selfie",
+    "stem": "SF1_half_heart_cheek",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie/SF1_half_heart_cheek_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie/SF1_half_heart_cheek_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/selfie/SF4_flower_ear_car",
+    "category": "selfie",
+    "stem": "SF4_flower_ear_car",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie/SF4_flower_ear_car_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie/SF4_flower_ear_car_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/selfie/SF5_sunset_soft_car",
+    "category": "selfie",
+    "stem": "SF5_sunset_soft_car",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie/SF5_sunset_soft_car_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie/SF5_sunset_soft_car_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/sitting/ST1_marble_staircase",
+    "category": "sitting",
+    "stem": "ST1_marble_staircase",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting/ST1_marble_staircase_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting/ST1_marble_staircase_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/sitting/ST4_dark_leather_drape",
+    "category": "sitting",
+    "stem": "ST4_dark_leather_drape",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting/ST4_dark_leather_drape_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting/ST4_dark_leather_drape_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/sitting/ST5_meadow_grass_gaze",
+    "category": "sitting",
+    "stem": "ST5_meadow_grass_gaze",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting/ST5_meadow_grass_gaze_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting/ST5_meadow_grass_gaze_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/street_clean/SC1_storefront_sunglasses",
+    "category": "street_clean",
+    "stem": "SC1_storefront_sunglasses",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC1_storefront_sunglasses_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC1_storefront_sunglasses_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/street_clean/SC2_red_cap_concrete",
+    "category": "street_clean",
+    "stem": "SC2_red_cap_concrete",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC2_red_cap_concrete_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC2_red_cap_concrete_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/street_clean/SC3_white_louvered_handup",
+    "category": "street_clean",
+    "stem": "SC3_white_louvered_handup",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC3_white_louvered_handup_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC3_white_louvered_handup_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/street_clean/SC4_bouquet_walk_street",
+    "category": "street_clean",
+    "stem": "SC4_bouquet_walk_street",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC4_bouquet_walk_street_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_clean/SC4_bouquet_walk_street_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/together/TG1_parisian_facade_duo",
+    "category": "together",
+    "stem": "TG1_parisian_facade_duo",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG1_parisian_facade_duo_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG1_parisian_facade_duo_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/together/TG2_digital_cam_mirror",
+    "category": "together",
+    "stem": "TG2_digital_cam_mirror",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG2_digital_cam_mirror_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG2_digital_cam_mirror_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/together/TG3_santorini_domes_back",
+    "category": "together",
+    "stem": "TG3_santorini_domes_back",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG3_santorini_domes_back_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG3_santorini_domes_back_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_curated_v3/together/TG5_oia_balcony_smile",
+    "category": "together",
+    "stem": "TG5_oia_balcony_smile",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG5_oia_balcony_smile_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/together/TG5_oia_balcony_smile_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/cafe/C1_patio_chin_hand",
+    "category": "cafe",
+    "stem": "C1_patio_chin_hand",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C1_patio_chin_hand_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C1_patio_chin_hand_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/cafe/C2_storefront_iced_drink",
+    "category": "cafe",
+    "stem": "C2_storefront_iced_drink",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C2_storefront_iced_drink_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C2_storefront_iced_drink_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/cafe/C3_armchair_iced_latte",
+    "category": "cafe",
+    "stem": "C3_armchair_iced_latte",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C3_armchair_iced_latte_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C3_armchair_iced_latte_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/cafe/C4_window_pastry_bite",
+    "category": "cafe",
+    "stem": "C4_window_pastry_bite",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C4_window_pastry_bite_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C4_window_pastry_bite_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/cafe/C5_laptop_work_smile",
+    "category": "cafe",
+    "stem": "C5_laptop_work_smile",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C5_laptop_work_smile_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C5_laptop_work_smile_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/cafe/C6_sleeve_cradled_cheek",
+    "category": "cafe",
+    "stem": "C6_sleeve_cradled_cheek",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C6_sleeve_cradled_cheek_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe/C6_sleeve_cradled_cheek_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/couple/P1_leather_pillar_lean",
+    "category": "couple",
+    "stem": "P1_leather_pillar_lean",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P1_leather_pillar_lean_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P1_leather_pillar_lean_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/couple/P2_concrete_stairs_rest",
+    "category": "couple",
+    "stem": "P2_concrete_stairs_rest",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P2_concrete_stairs_rest_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P2_concrete_stairs_rest_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/couple/P3_storefront_candid",
+    "category": "couple",
+    "stem": "P3_storefront_candid",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P3_storefront_candid_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P3_storefront_candid_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/couple/P4_streetlamp_coffee",
+    "category": "couple",
+    "stem": "P4_streetlamp_coffee",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P4_streetlamp_coffee_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P4_streetlamp_coffee_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/couple/P5_doorway_stair_gaze",
+    "category": "couple",
+    "stem": "P5_doorway_stair_gaze",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P5_doorway_stair_gaze_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/couple/P5_doorway_stair_gaze_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/mirror/M1_burgundy_hem_pinch",
+    "category": "mirror",
+    "stem": "M1_burgundy_hem_pinch",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror/M1_burgundy_hem_pinch_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror/M1_burgundy_hem_pinch_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/mirror/M2_moody_angled_mirror",
+    "category": "mirror",
+    "stem": "M2_moody_angled_mirror",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror/M2_moody_angled_mirror_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror/M2_moody_angled_mirror_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/mirror/M4_closet_collar_adjust",
+    "category": "mirror",
+    "stem": "M4_closet_collar_adjust",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror/M4_closet_collar_adjust_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror/M4_closet_collar_adjust_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/solo/S2_crosswalk_pantsuit",
+    "category": "solo",
+    "stem": "S2_crosswalk_pantsuit",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S2_crosswalk_pantsuit_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S2_crosswalk_pantsuit_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/solo/S3_shutter_hand_hair",
+    "category": "solo",
+    "stem": "S3_shutter_hand_hair",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S3_shutter_hand_hair_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S3_shutter_hand_hair_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/solo/S4_transit_hat_brim",
+    "category": "solo",
+    "stem": "S4_transit_hat_brim",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S4_transit_hat_brim_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S4_transit_hat_brim_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/solo/S5_gate_cap_gaze",
+    "category": "solo",
+    "stem": "S5_gate_cap_gaze",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S5_gate_cap_gaze_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S5_gate_cap_gaze_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/solo/S6_golden_hour_hip",
+    "category": "solo",
+    "stem": "S6_golden_hour_hip",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S6_golden_hour_hip_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/solo/S6_golden_hour_hip_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/travel/T1_seaside_coffee",
+    "category": "travel",
+    "stem": "T1_seaside_coffee",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T1_seaside_coffee_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T1_seaside_coffee_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/travel/T2_airport_suitcase",
+    "category": "travel",
+    "stem": "T2_airport_suitcase",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T2_airport_suitcase_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T2_airport_suitcase_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/travel/T5_sunset_railing_lean",
+    "category": "travel",
+    "stem": "T5_sunset_railing_lean",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T5_sunset_railing_lean_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T5_sunset_railing_lean_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "pinterest_review/travel/T6_beach_pier_lookback",
+    "category": "travel",
+    "stem": "T6_beach_pier_lookback",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T6_beach_pier_lookback_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel/T6_beach_pier_lookback_mannequin.webp",
+    "status": "done"
+  }
+]

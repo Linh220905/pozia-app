@@ -1,0 +1,968 @@
+[
+  {
+    "stem": "C1_cafe_carette_tea",
+    "src": "C1_cafe_carette_tea.webp",
+    "ghost": "C1_cafe_carette_tea_ghost.png",
+    "contour": "C1_cafe_carette_tea_contour.png"
+  },
+  {
+    "stem": "E4_haussmann_trench",
+    "src": "E4_haussmann_trench.webp",
+    "ghost": "E4_haussmann_trench_ghost.png",
+    "contour": "E4_haussmann_trench_contour.png"
+  },
+  {
+    "stem": "G4_tennis_net_lean",
+    "src": "G4_tennis_net_lean.webp",
+    "ghost": "G4_tennis_net_lean_ghost.png",
+    "contour": "G4_tennis_net_lean_contour.png"
+  },
+  {
+    "stem": "M1_vanity_off_shoulder",
+    "src": "M1_vanity_off_shoulder.webp",
+    "ghost": "M1_vanity_off_shoulder_ghost.png",
+    "contour": "M1_vanity_off_shoulder_contour.png"
+  },
+  {
+    "stem": "M4_modern_arched_knit",
+    "src": "M4_modern_arched_knit.webp",
+    "ghost": "M4_modern_arched_knit_ghost.png",
+    "contour": "M4_modern_arched_knit_contour.png"
+  },
+  {
+    "stem": "OD1_coastal_rock_wave",
+    "src": "OD1_coastal_rock_wave.webp",
+    "ghost": "OD1_coastal_rock_wave_ghost.png",
+    "contour": "OD1_coastal_rock_wave_contour.png"
+  },
+  {
+    "stem": "P2_seine_eiffel_night",
+    "src": "P2_seine_eiffel_night.webp",
+    "ghost": "P2_seine_eiffel_night_ghost.png",
+    "contour": "P2_seine_eiffel_night_contour.png"
+  },
+  {
+    "stem": "SF3_golden_car_window",
+    "src": "SF3_golden_car_window.webp",
+    "ghost": "SF3_golden_car_window_ghost.png",
+    "contour": "SF3_golden_car_window_contour.png"
+  },
+  {
+    "stem": "ST2_terracotta_villa",
+    "src": "ST2_terracotta_villa.webp",
+    "ghost": "ST2_terracotta_villa_ghost.png",
+    "contour": "ST2_terracotta_villa_contour.png"
+  },
+  {
+    "stem": "ST3_cognac_sofa_chin",
+    "src": "ST3_cognac_sofa_chin.webp",
+    "ghost": "ST3_cognac_sofa_chin_ghost.png",
+    "contour": "ST3_cognac_sofa_chin_contour.png"
+  },
+  {
+    "stem": "T1_swiss_alpine_lake",
+    "src": "T1_swiss_alpine_lake.webp",
+    "ghost": "T1_swiss_alpine_lake_ghost.png",
+    "contour": "T1_swiss_alpine_lake_contour.png"
+  },
+  {
+    "stem": "T4_santorini_archway",
+    "src": "T4_santorini_archway.webp",
+    "ghost": "T4_santorini_archway_ghost.png",
+    "contour": "T4_santorini_archway_contour.png"
+  },
+  {
+    "stem": "T5_louvre_pyramid",
+    "src": "T5_louvre_pyramid.webp",
+    "ghost": "T5_louvre_pyramid_ghost.png",
+    "contour": "T5_louvre_pyramid_contour.png"
+  },
+  {
+    "stem": "TG4_caldera_blue_dress",
+    "src": "TG4_caldera_blue_dress.webp",
+    "ghost": "TG4_caldera_blue_dress_ghost.png",
+    "contour": "TG4_caldera_blue_dress_contour.png"
+  },
+  {
+    "stem": "V2_westlake_sunset_cafe",
+    "src": "V2_westlake_sunset_cafe.webp",
+    "ghost": "V2_westlake_sunset_cafe_ghost.png",
+    "contour": "V2_westlake_sunset_cafe_contour.png"
+  },
+  {
+    "stem": "V4_dark_bistro_dining",
+    "src": "V4_dark_bistro_dining.webp",
+    "ghost": "V4_dark_bistro_dining_ghost.png",
+    "contour": "V4_dark_bistro_dining_contour.png"
+  },
+  {
+    "stem": "V6_dalat_cloud_deck",
+    "src": "V6_dalat_cloud_deck.webp",
+    "ghost": "V6_dalat_cloud_deck_ghost.png",
+    "contour": "V6_dalat_cloud_deck_contour.png"
+  },
+  {
+    "stem": "V8_hoian_balcony_nonla",
+    "src": "V8_hoian_balcony_nonla.webp",
+    "ghost": "V8_hoian_balcony_nonla_ghost.png",
+    "contour": "V8_hoian_balcony_nonla_contour.png"
+  },
+  {
+    "stem": "cafe-seated-lean",
+    "src": "cafe-seated-lean.jpg",
+    "ghost": "cafe-seated-lean_ghost.png",
+    "contour": "cafe-seated-lean_contour.png"
+  },
+  {
+    "stem": "cafe-window-gaze",
+    "src": "cafe-window-gaze.jpg",
+    "ghost": "cafe-window-gaze_ghost.png",
+    "contour": "cafe-window-gaze_contour.png"
+  },
+  {
+    "stem": "cafe__C1_patio_chin_hand",
+    "src": "cafe__C1_patio_chin_hand.webp",
+    "ghost": "cafe__C1_patio_chin_hand_ghost.png",
+    "contour": "cafe__C1_patio_chin_hand_contour.png"
+  },
+  {
+    "stem": "cafe__C2_storefront_iced_drink",
+    "src": "cafe__C2_storefront_iced_drink.webp",
+    "ghost": "cafe__C2_storefront_iced_drink_ghost.png",
+    "contour": "cafe__C2_storefront_iced_drink_contour.png"
+  },
+  {
+    "stem": "cafe__C3_armchair_iced_latte",
+    "src": "cafe__C3_armchair_iced_latte.webp",
+    "ghost": "cafe__C3_armchair_iced_latte_ghost.png",
+    "contour": "cafe__C3_armchair_iced_latte_contour.png"
+  },
+  {
+    "stem": "cafe__C4_window_pastry_bite",
+    "src": "cafe__C4_window_pastry_bite.webp",
+    "ghost": "cafe__C4_window_pastry_bite_ghost.png",
+    "contour": "cafe__C4_window_pastry_bite_contour.png"
+  },
+  {
+    "stem": "cafe__C5_laptop_work_smile",
+    "src": "cafe__C5_laptop_work_smile.webp",
+    "ghost": "cafe__C5_laptop_work_smile_ghost.png",
+    "contour": "cafe__C5_laptop_work_smile_contour.png"
+  },
+  {
+    "stem": "cafe__C6_sleeve_cradled_cheek",
+    "src": "cafe__C6_sleeve_cradled_cheek.webp",
+    "ghost": "cafe__C6_sleeve_cradled_cheek_ghost.png",
+    "contour": "cafe__C6_sleeve_cradled_cheek_contour.png"
+  },
+  {
+    "stem": "cafe_bistro__C2_parisian_croissant",
+    "src": "cafe_bistro__C2_parisian_croissant.webp",
+    "ghost": "cafe_bistro__C2_parisian_croissant_ghost.png",
+    "contour": "cafe_bistro__C2_parisian_croissant_contour.png"
+  },
+  {
+    "stem": "cafe_bistro__C3_eiffel_balcony_espresso",
+    "src": "cafe_bistro__C3_eiffel_balcony_espresso.webp",
+    "ghost": "cafe_bistro__C3_eiffel_balcony_espresso_ghost.png",
+    "contour": "cafe_bistro__C3_eiffel_balcony_espresso_contour.png"
+  },
+  {
+    "stem": "cafe_bistro__C4_candlelit_wine_candid",
+    "src": "cafe_bistro__C4_candlelit_wine_candid.webp",
+    "ghost": "cafe_bistro__C4_candlelit_wine_candid_ghost.png",
+    "contour": "cafe_bistro__C4_candlelit_wine_candid_contour.png"
+  },
+  {
+    "stem": "cafe_bistro__C5_grand_brasserie_chin",
+    "src": "cafe_bistro__C5_grand_brasserie_chin.webp",
+    "ghost": "cafe_bistro__C5_grand_brasserie_chin_ghost.png",
+    "contour": "cafe_bistro__C5_grand_brasserie_chin_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC10_concrete_cafe_camera",
+    "src": "cafe_men__MC10_concrete_cafe_camera.webp",
+    "ghost": "cafe_men__MC10_concrete_cafe_camera_ghost.png",
+    "contour": "cafe_men__MC10_concrete_cafe_camera_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC11_window_blinds_chin_rest",
+    "src": "cafe_men__MC11_window_blinds_chin_rest.webp",
+    "ghost": "cafe_men__MC11_window_blinds_chin_rest_ghost.png",
+    "contour": "cafe_men__MC11_window_blinds_chin_rest_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC1_sunlit_charcoal_latte",
+    "src": "cafe_men__MC1_sunlit_charcoal_latte.webp",
+    "ghost": "cafe_men__MC1_sunlit_charcoal_latte_ghost.png",
+    "contour": "cafe_men__MC1_sunlit_charcoal_latte_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC3_window_cardigan_cheek",
+    "src": "cafe_men__MC3_window_cardigan_cheek.webp",
+    "ghost": "cafe_men__MC3_window_cardigan_cheek_ghost.png",
+    "contour": "cafe_men__MC3_window_cardigan_cheek_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC4_parisian_bistro_martini",
+    "src": "cafe_men__MC4_parisian_bistro_martini.webp",
+    "ghost": "cafe_men__MC4_parisian_bistro_martini_ghost.png",
+    "contour": "cafe_men__MC4_parisian_bistro_martini_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC5_candlelit_dinner_profile",
+    "src": "cafe_men__MC5_candlelit_dinner_profile.webp",
+    "ghost": "cafe_men__MC5_candlelit_dinner_profile_ghost.png",
+    "contour": "cafe_men__MC5_candlelit_dinner_profile_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC6_night_rooftop_cocktail",
+    "src": "cafe_men__MC6_night_rooftop_cocktail.webp",
+    "ghost": "cafe_men__MC6_night_rooftop_cocktail_ghost.png",
+    "contour": "cafe_men__MC6_night_rooftop_cocktail_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC7_skyline_balcony_wine",
+    "src": "cafe_men__MC7_skyline_balcony_wine.webp",
+    "ghost": "cafe_men__MC7_skyline_balcony_wine_ghost.png",
+    "contour": "cafe_men__MC7_skyline_balcony_wine_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC8_twilight_rooftop_blazer",
+    "src": "cafe_men__MC8_twilight_rooftop_blazer.webp",
+    "ghost": "cafe_men__MC8_twilight_rooftop_blazer_ghost.png",
+    "contour": "cafe_men__MC8_twilight_rooftop_blazer_contour.png"
+  },
+  {
+    "stem": "cafe_men__MC9_dubai_marina_terrace",
+    "src": "cafe_men__MC9_dubai_marina_terrace.webp",
+    "ghost": "cafe_men__MC9_dubai_marina_terrace_ghost.png",
+    "contour": "cafe_men__MC9_dubai_marina_terrace_contour.png"
+  },
+  {
+    "stem": "city_editorial__E1_stone_colonnade",
+    "src": "city_editorial__E1_stone_colonnade.webp",
+    "ghost": "city_editorial__E1_stone_colonnade_ghost.png",
+    "contour": "city_editorial__E1_stone_colonnade_contour.png"
+  },
+  {
+    "stem": "city_editorial__E2_seine_yacht_eiffel",
+    "src": "city_editorial__E2_seine_yacht_eiffel.webp",
+    "ghost": "city_editorial__E2_seine_yacht_eiffel_ghost.png",
+    "contour": "city_editorial__E2_seine_yacht_eiffel_contour.png"
+  },
+  {
+    "stem": "city_editorial__E3_parisian_rooftop",
+    "src": "city_editorial__E3_parisian_rooftop.webp",
+    "ghost": "city_editorial__E3_parisian_rooftop_ghost.png",
+    "contour": "city_editorial__E3_parisian_rooftop_contour.png"
+  },
+  {
+    "stem": "couple__P1_leather_pillar_lean",
+    "src": "couple__P1_leather_pillar_lean.webp",
+    "ghost": "couple__P1_leather_pillar_lean_ghost.png",
+    "contour": "couple__P1_leather_pillar_lean_contour.png"
+  },
+  {
+    "stem": "couple__P2_concrete_stairs_rest",
+    "src": "couple__P2_concrete_stairs_rest.webp",
+    "ghost": "couple__P2_concrete_stairs_rest_ghost.png",
+    "contour": "couple__P2_concrete_stairs_rest_contour.png"
+  },
+  {
+    "stem": "couple__P3_storefront_candid",
+    "src": "couple__P3_storefront_candid.webp",
+    "ghost": "couple__P3_storefront_candid_ghost.png",
+    "contour": "couple__P3_storefront_candid_contour.png"
+  },
+  {
+    "stem": "couple__P4_streetlamp_coffee",
+    "src": "couple__P4_streetlamp_coffee.webp",
+    "ghost": "couple__P4_streetlamp_coffee_ghost.png",
+    "contour": "couple__P4_streetlamp_coffee_contour.png"
+  },
+  {
+    "stem": "couple__P5_doorway_stair_gaze",
+    "src": "couple__P5_doorway_stair_gaze.webp",
+    "ghost": "couple__P5_doorway_stair_gaze_ghost.png",
+    "contour": "couple__P5_doorway_stair_gaze_contour.png"
+  },
+  {
+    "stem": "couple_cinematic__P1_trocadero_steps_eiffel",
+    "src": "couple_cinematic__P1_trocadero_steps_eiffel.webp",
+    "ghost": "couple_cinematic__P1_trocadero_steps_eiffel_ghost.png",
+    "contour": "couple_cinematic__P1_trocadero_steps_eiffel_contour.png"
+  },
+  {
+    "stem": "couple_cinematic__P3_amalfi_sunset_balcony",
+    "src": "couple_cinematic__P3_amalfi_sunset_balcony.webp",
+    "ghost": "couple_cinematic__P3_amalfi_sunset_balcony_ghost.png",
+    "contour": "couple_cinematic__P3_amalfi_sunset_balcony_contour.png"
+  },
+  {
+    "stem": "couple_cinematic__P4_lake_como_balustrade",
+    "src": "couple_cinematic__P4_lake_como_balustrade.webp",
+    "ghost": "couple_cinematic__P4_lake_como_balustrade_ghost.png",
+    "contour": "couple_cinematic__P4_lake_como_balustrade_contour.png"
+  },
+  {
+    "stem": "gym_men__MG1_monochrome_back_flex",
+    "src": "gym_men__MG1_monochrome_back_flex.webp",
+    "ghost": "gym_men__MG1_monochrome_back_flex_ghost.png",
+    "contour": "gym_men__MG1_monochrome_back_flex_contour.png"
+  },
+  {
+    "stem": "gym_men__MG2_bw_equipment_mirror",
+    "src": "gym_men__MG2_bw_equipment_mirror.webp",
+    "ghost": "gym_men__MG2_bw_equipment_mirror_ghost.png",
+    "contour": "gym_men__MG2_bw_equipment_mirror_contour.png"
+  },
+  {
+    "stem": "gym_men__MG5_blue_track_quad_stretch",
+    "src": "gym_men__MG5_blue_track_quad_stretch.webp",
+    "ghost": "gym_men__MG5_blue_track_quad_stretch_ghost.png",
+    "contour": "gym_men__MG5_blue_track_quad_stretch_contour.png"
+  },
+  {
+    "stem": "gym_pilates__G5_tennis_seated_racket",
+    "src": "gym_pilates__G5_tennis_seated_racket.webp",
+    "ghost": "gym_pilates__G5_tennis_seated_racket_ghost.png",
+    "contour": "gym_pilates__G5_tennis_seated_racket_contour.png"
+  },
+  {
+    "stem": "mirror-phone-high",
+    "src": "mirror-phone-high.jpg",
+    "ghost": "mirror-phone-high_ghost.png",
+    "contour": "mirror-phone-high_contour.png"
+  },
+  {
+    "stem": "mirror__M1_burgundy_hem_pinch",
+    "src": "mirror__M1_burgundy_hem_pinch.webp",
+    "ghost": "mirror__M1_burgundy_hem_pinch_ghost.png",
+    "contour": "mirror__M1_burgundy_hem_pinch_contour.png"
+  },
+  {
+    "stem": "mirror__M2_moody_angled_mirror",
+    "src": "mirror__M2_moody_angled_mirror.webp",
+    "ghost": "mirror__M2_moody_angled_mirror_ghost.png",
+    "contour": "mirror__M2_moody_angled_mirror_contour.png"
+  },
+  {
+    "stem": "mirror__M4_closet_collar_adjust",
+    "src": "mirror__M4_closet_collar_adjust.webp",
+    "ghost": "mirror__M4_closet_collar_adjust_ghost.png",
+    "contour": "mirror__M4_closet_collar_adjust_contour.png"
+  },
+  {
+    "stem": "mirror_luxury__M2_gilded_suite_mirror",
+    "src": "mirror_luxury__M2_gilded_suite_mirror.webp",
+    "ghost": "mirror_luxury__M2_gilded_suite_mirror_ghost.png",
+    "contour": "mirror_luxury__M2_gilded_suite_mirror_contour.png"
+  },
+  {
+    "stem": "mirror_luxury__M3_gold_arched_resort",
+    "src": "mirror_luxury__M3_gold_arched_resort.webp",
+    "ghost": "mirror_luxury__M3_gold_arched_resort_ghost.png",
+    "contour": "mirror_luxury__M3_gold_arched_resort_contour.png"
+  },
+  {
+    "stem": "mirror_men__MM1_arched_polo_fit",
+    "src": "mirror_men__MM1_arched_polo_fit.webp",
+    "ghost": "mirror_men__MM1_arched_polo_fit_ghost.png",
+    "contour": "mirror_men__MM1_arched_polo_fit_contour.png"
+  },
+  {
+    "stem": "mirror_men__MM3_oversized_tee_door",
+    "src": "mirror_men__MM3_oversized_tee_door.webp",
+    "ghost": "mirror_men__MM3_oversized_tee_door_ghost.png",
+    "contour": "mirror_men__MM3_oversized_tee_door_contour.png"
+  },
+  {
+    "stem": "mirror_men__MM4_korean_watch_tee",
+    "src": "mirror_men__MM4_korean_watch_tee.webp",
+    "ghost": "mirror_men__MM4_korean_watch_tee_ghost.png",
+    "contour": "mirror_men__MM4_korean_watch_tee_contour.png"
+  },
+  {
+    "stem": "mirror_men__MM5_city_night_apartment",
+    "src": "mirror_men__MM5_city_night_apartment.webp",
+    "ghost": "mirror_men__MM5_city_night_apartment_ghost.png",
+    "contour": "mirror_men__MM5_city_night_apartment_contour.png"
+  },
+  {
+    "stem": "mirror_men__MM6_steel_elevator_sunglasses",
+    "src": "mirror_men__MM6_steel_elevator_sunglasses.webp",
+    "ghost": "mirror_men__MM6_steel_elevator_sunglasses_ghost.png",
+    "contour": "mirror_men__MM6_steel_elevator_sunglasses_contour.png"
+  },
+  {
+    "stem": "mirror_men__MM7_hoodie_elevator_selfie",
+    "src": "mirror_men__MM7_hoodie_elevator_selfie.webp",
+    "ghost": "mirror_men__MM7_hoodie_elevator_selfie_ghost.png",
+    "contour": "mirror_men__MM7_hoodie_elevator_selfie_contour.png"
+  },
+  {
+    "stem": "outdoor_nature__OD2_canola_meadow_cam",
+    "src": "outdoor_nature__OD2_canola_meadow_cam.webp",
+    "ghost": "outdoor_nature__OD2_canola_meadow_cam_ghost.png",
+    "contour": "outdoor_nature__OD2_canola_meadow_cam_contour.png"
+  },
+  {
+    "stem": "outdoor_nature__OD3_flower_field_lean",
+    "src": "outdoor_nature__OD3_flower_field_lean.webp",
+    "ghost": "outdoor_nature__OD3_flower_field_lean_ghost.png",
+    "contour": "outdoor_nature__OD3_flower_field_lean_contour.png"
+  },
+  {
+    "stem": "outdoor_nature__OD4_meadow_lookback",
+    "src": "outdoor_nature__OD4_meadow_lookback.webp",
+    "ghost": "outdoor_nature__OD4_meadow_lookback_ghost.png",
+    "contour": "outdoor_nature__OD4_meadow_lookback_contour.png"
+  },
+  {
+    "stem": "outdoor_nature__OD5_forest_pine_lake",
+    "src": "outdoor_nature__OD5_forest_pine_lake.webp",
+    "ghost": "outdoor_nature__OD5_forest_pine_lake_ghost.png",
+    "contour": "outdoor_nature__OD5_forest_pine_lake_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO10_yacht_white_linen",
+    "src": "outdoor_vn_men__MO10_yacht_white_linen.webp",
+    "ghost": "outdoor_vn_men__MO10_yacht_white_linen_ghost.png",
+    "contour": "outdoor_vn_men__MO10_yacht_white_linen_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO11_palm_trunk_sage_linen",
+    "src": "outdoor_vn_men__MO11_palm_trunk_sage_linen.webp",
+    "ghost": "outdoor_vn_men__MO11_palm_trunk_sage_linen_ghost.png",
+    "contour": "outdoor_vn_men__MO11_palm_trunk_sage_linen_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO2_tropical_leaf_vn_cafe",
+    "src": "outdoor_vn_men__MO2_tropical_leaf_vn_cafe.webp",
+    "ghost": "outdoor_vn_men__MO2_tropical_leaf_vn_cafe_ghost.png",
+    "contour": "outdoor_vn_men__MO2_tropical_leaf_vn_cafe_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO3_white_linen_coastal",
+    "src": "outdoor_vn_men__MO3_white_linen_coastal.webp",
+    "ghost": "outdoor_vn_men__MO3_white_linen_coastal_ghost.png",
+    "contour": "outdoor_vn_men__MO3_white_linen_coastal_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO5_dusk_shoreline_arms",
+    "src": "outdoor_vn_men__MO5_dusk_shoreline_arms.webp",
+    "ghost": "outdoor_vn_men__MO5_dusk_shoreline_arms_ghost.png",
+    "contour": "outdoor_vn_men__MO5_dusk_shoreline_arms_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO6_infinity_pool_palms",
+    "src": "outdoor_vn_men__MO6_infinity_pool_palms.webp",
+    "ghost": "outdoor_vn_men__MO6_infinity_pool_palms_ghost.png",
+    "contour": "outdoor_vn_men__MO6_infinity_pool_palms_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO7_overhead_pool_cocktail",
+    "src": "outdoor_vn_men__MO7_overhead_pool_cocktail.webp",
+    "ghost": "outdoor_vn_men__MO7_overhead_pool_cocktail_ghost.png",
+    "contour": "outdoor_vn_men__MO7_overhead_pool_cocktail_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO8_rooftop_pool_frangipani",
+    "src": "outdoor_vn_men__MO8_rooftop_pool_frangipani.webp",
+    "ghost": "outdoor_vn_men__MO8_rooftop_pool_frangipani_ghost.png",
+    "contour": "outdoor_vn_men__MO8_rooftop_pool_frangipani_contour.png"
+  },
+  {
+    "stem": "outdoor_vn_men__MO9_yacht_bow_ocean_recline",
+    "src": "outdoor_vn_men__MO9_yacht_bow_ocean_recline.webp",
+    "ghost": "outdoor_vn_men__MO9_yacht_bow_ocean_recline_ghost.png",
+    "contour": "outdoor_vn_men__MO9_yacht_bow_ocean_recline_contour.png"
+  },
+  {
+    "stem": "selfie__SF1_half_heart_cheek",
+    "src": "selfie__SF1_half_heart_cheek.webp",
+    "ghost": "selfie__SF1_half_heart_cheek_ghost.png",
+    "contour": "selfie__SF1_half_heart_cheek_contour.png"
+  },
+  {
+    "stem": "selfie__SF4_flower_ear_car",
+    "src": "selfie__SF4_flower_ear_car.webp",
+    "ghost": "selfie__SF4_flower_ear_car_ghost.png",
+    "contour": "selfie__SF4_flower_ear_car_contour.png"
+  },
+  {
+    "stem": "selfie__SF5_sunset_soft_car",
+    "src": "selfie__SF5_sunset_soft_car.webp",
+    "ghost": "selfie__SF5_sunset_soft_car_ghost.png",
+    "contour": "selfie__SF5_sunset_soft_car_contour.png"
+  },
+  {
+    "stem": "selfie_men__MF2_golden_crewneck_car",
+    "src": "selfie_men__MF2_golden_crewneck_car.webp",
+    "ghost": "selfie_men__MF2_golden_crewneck_car_ghost.png",
+    "contour": "selfie_men__MF2_golden_crewneck_car_contour.png"
+  },
+  {
+    "stem": "selfie_men__MF3_sunlit_car_head_tilt",
+    "src": "selfie_men__MF3_sunlit_car_head_tilt.webp",
+    "ghost": "selfie_men__MF3_sunlit_car_head_tilt_ghost.png",
+    "contour": "selfie_men__MF3_sunlit_car_head_tilt_contour.png"
+  },
+  {
+    "stem": "selfie_men__MF4_outdoor_greenery_cap",
+    "src": "selfie_men__MF4_outdoor_greenery_cap.webp",
+    "ghost": "selfie_men__MF4_outdoor_greenery_cap_ghost.png",
+    "contour": "selfie_men__MF4_outdoor_greenery_cap_contour.png"
+  },
+  {
+    "stem": "selfie_men__MF5_sunlit_hoodie_window",
+    "src": "selfie_men__MF5_sunlit_hoodie_window.webp",
+    "ghost": "selfie_men__MF5_sunlit_hoodie_window_ghost.png",
+    "contour": "selfie_men__MF5_sunlit_hoodie_window_contour.png"
+  },
+  {
+    "stem": "sitting__ST1_marble_staircase",
+    "src": "sitting__ST1_marble_staircase.webp",
+    "ghost": "sitting__ST1_marble_staircase_ghost.png",
+    "contour": "sitting__ST1_marble_staircase_contour.png"
+  },
+  {
+    "stem": "sitting__ST4_dark_leather_drape",
+    "src": "sitting__ST4_dark_leather_drape.webp",
+    "ghost": "sitting__ST4_dark_leather_drape_ghost.png",
+    "contour": "sitting__ST4_dark_leather_drape_contour.png"
+  },
+  {
+    "stem": "sitting__ST5_meadow_grass_gaze",
+    "src": "sitting__ST5_meadow_grass_gaze.webp",
+    "ghost": "sitting__ST5_meadow_grass_gaze_ghost.png",
+    "contour": "sitting__ST5_meadow_grass_gaze_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS10_golden_beach_linen",
+    "src": "sitting_men__MS10_golden_beach_linen.webp",
+    "ghost": "sitting_men__MS10_golden_beach_linen_ghost.png",
+    "contour": "sitting_men__MS10_golden_beach_linen_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS11_night_sports_car_lean",
+    "src": "sitting_men__MS11_night_sports_car_lean.webp",
+    "ghost": "sitting_men__MS11_night_sports_car_lean_ghost.png",
+    "contour": "sitting_men__MS11_night_sports_car_lean_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS12_luxury_hotel_armchair",
+    "src": "sitting_men__MS12_luxury_hotel_armchair.webp",
+    "ghost": "sitting_men__MS12_luxury_hotel_armchair_ghost.png",
+    "contour": "sitting_men__MS12_luxury_hotel_armchair_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS1_marble_stair_white_shirt",
+    "src": "sitting_men__MS1_marble_stair_white_shirt.webp",
+    "ghost": "sitting_men__MS1_marble_stair_white_shirt_ghost.png",
+    "contour": "sitting_men__MS1_marble_stair_white_shirt_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS2_steel_railed_steps",
+    "src": "sitting_men__MS2_steel_railed_steps.webp",
+    "ghost": "sitting_men__MS2_steel_railed_steps_ghost.png",
+    "contour": "sitting_men__MS2_steel_railed_steps_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS3_cream_linen_sofa",
+    "src": "sitting_men__MS3_cream_linen_sofa.webp",
+    "ghost": "sitting_men__MS3_cream_linen_sofa_ghost.png",
+    "contour": "sitting_men__MS3_cream_linen_sofa_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS4_espresso_leather_sofa",
+    "src": "sitting_men__MS4_espresso_leather_sofa.webp",
+    "ghost": "sitting_men__MS4_espresso_leather_sofa_ghost.png",
+    "contour": "sitting_men__MS4_espresso_leather_sofa_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS5_cognac_armchair_studio",
+    "src": "sitting_men__MS5_cognac_armchair_studio.webp",
+    "ghost": "sitting_men__MS5_cognac_armchair_studio_ghost.png",
+    "contour": "sitting_men__MS5_cognac_armchair_studio_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS6_rooftop_glass_coffee",
+    "src": "sitting_men__MS6_rooftop_glass_coffee.webp",
+    "ghost": "sitting_men__MS6_rooftop_glass_coffee_ghost.png",
+    "contour": "sitting_men__MS6_rooftop_glass_coffee_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS7_sunset_skyline_balcony",
+    "src": "sitting_men__MS7_sunset_skyline_balcony.webp",
+    "ghost": "sitting_men__MS7_sunset_skyline_balcony_ghost.png",
+    "contour": "sitting_men__MS7_sunset_skyline_balcony_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS8_dusk_sand_seated_side",
+    "src": "sitting_men__MS8_dusk_sand_seated_side.webp",
+    "ghost": "sitting_men__MS8_dusk_sand_seated_side_ghost.png",
+    "contour": "sitting_men__MS8_dusk_sand_seated_side_contour.png"
+  },
+  {
+    "stem": "sitting_men__MS9_sunset_beach_knee_hug",
+    "src": "sitting_men__MS9_sunset_beach_knee_hug.webp",
+    "ghost": "sitting_men__MS9_sunset_beach_knee_hug_ghost.png",
+    "contour": "sitting_men__MS9_sunset_beach_knee_hug_contour.png"
+  },
+  {
+    "stem": "solo__S2_crosswalk_pantsuit",
+    "src": "solo__S2_crosswalk_pantsuit.webp",
+    "ghost": "solo__S2_crosswalk_pantsuit_ghost.png",
+    "contour": "solo__S2_crosswalk_pantsuit_contour.png"
+  },
+  {
+    "stem": "solo__S3_shutter_hand_hair",
+    "src": "solo__S3_shutter_hand_hair.webp",
+    "ghost": "solo__S3_shutter_hand_hair_ghost.png",
+    "contour": "solo__S3_shutter_hand_hair_contour.png"
+  },
+  {
+    "stem": "solo__S4_transit_hat_brim",
+    "src": "solo__S4_transit_hat_brim.webp",
+    "ghost": "solo__S4_transit_hat_brim_ghost.png",
+    "contour": "solo__S4_transit_hat_brim_contour.png"
+  },
+  {
+    "stem": "solo__S5_gate_cap_gaze",
+    "src": "solo__S5_gate_cap_gaze.webp",
+    "ghost": "solo__S5_gate_cap_gaze_ghost.png",
+    "contour": "solo__S5_gate_cap_gaze_contour.png"
+  },
+  {
+    "stem": "solo__S6_golden_hour_hip",
+    "src": "solo__S6_golden_hour_hip.webp",
+    "ghost": "solo__S6_golden_hour_hip_ghost.png",
+    "contour": "solo__S6_golden_hour_hip_contour.png"
+  },
+  {
+    "stem": "street_clean__SC1_storefront_sunglasses",
+    "src": "street_clean__SC1_storefront_sunglasses.webp",
+    "ghost": "street_clean__SC1_storefront_sunglasses_ghost.png",
+    "contour": "street_clean__SC1_storefront_sunglasses_contour.png"
+  },
+  {
+    "stem": "street_clean__SC2_red_cap_concrete",
+    "src": "street_clean__SC2_red_cap_concrete.webp",
+    "ghost": "street_clean__SC2_red_cap_concrete_ghost.png",
+    "contour": "street_clean__SC2_red_cap_concrete_contour.png"
+  },
+  {
+    "stem": "street_clean__SC3_white_louvered_handup",
+    "src": "street_clean__SC3_white_louvered_handup.webp",
+    "ghost": "street_clean__SC3_white_louvered_handup_ghost.png",
+    "contour": "street_clean__SC3_white_louvered_handup_contour.png"
+  },
+  {
+    "stem": "street_clean__SC4_bouquet_walk_street",
+    "src": "street_clean__SC4_bouquet_walk_street.webp",
+    "ghost": "street_clean__SC4_bouquet_walk_street_ghost.png",
+    "contour": "street_clean__SC4_bouquet_walk_street_contour.png"
+  },
+  {
+    "stem": "street_men__MR10_burgundy_concrete_wall",
+    "src": "street_men__MR10_burgundy_concrete_wall.webp",
+    "ghost": "street_men__MR10_burgundy_concrete_wall_ghost.png",
+    "contour": "street_men__MR10_burgundy_concrete_wall_contour.png"
+  },
+  {
+    "stem": "street_men__MR11_stone_facade_burgundy",
+    "src": "street_men__MR11_stone_facade_burgundy.webp",
+    "ghost": "street_men__MR11_stone_facade_burgundy_ghost.png",
+    "contour": "street_men__MR11_stone_facade_burgundy_contour.png"
+  },
+  {
+    "stem": "street_men__MR12_burgundy_three_piece_suit",
+    "src": "street_men__MR12_burgundy_three_piece_suit.webp",
+    "ghost": "street_men__MR12_burgundy_three_piece_suit_ghost.png",
+    "contour": "street_men__MR12_burgundy_three_piece_suit_contour.png"
+  },
+  {
+    "stem": "street_men__MR13_dark_overcoat_terrace",
+    "src": "street_men__MR13_dark_overcoat_terrace.webp",
+    "ghost": "street_men__MR13_dark_overcoat_terrace_ghost.png",
+    "contour": "street_men__MR13_dark_overcoat_terrace_contour.png"
+  },
+  {
+    "stem": "street_men__MR14_black_overcoat_stairs",
+    "src": "street_men__MR14_black_overcoat_stairs.webp",
+    "ghost": "street_men__MR14_black_overcoat_stairs_ghost.png",
+    "contour": "street_men__MR14_black_overcoat_stairs_contour.png"
+  },
+  {
+    "stem": "street_men__MR15_navy_wool_coat_steps",
+    "src": "street_men__MR15_navy_wool_coat_steps.webp",
+    "ghost": "street_men__MR15_navy_wool_coat_steps_ghost.png",
+    "contour": "street_men__MR15_navy_wool_coat_steps_contour.png"
+  },
+  {
+    "stem": "street_men__MR16_canary_wharf_bench",
+    "src": "street_men__MR16_canary_wharf_bench.webp",
+    "ghost": "street_men__MR16_canary_wharf_bench_ghost.png",
+    "contour": "street_men__MR16_canary_wharf_bench_contour.png"
+  },
+  {
+    "stem": "street_men__MR17_downtown_crosswalk_pole",
+    "src": "street_men__MR17_downtown_crosswalk_pole.webp",
+    "ghost": "street_men__MR17_downtown_crosswalk_pole_ghost.png",
+    "contour": "street_men__MR17_downtown_crosswalk_pole_contour.png"
+  },
+  {
+    "stem": "street_men__MR18_luxury_boutique_lamp",
+    "src": "street_men__MR18_luxury_boutique_lamp.webp",
+    "ghost": "street_men__MR18_luxury_boutique_lamp_ghost.png",
+    "contour": "street_men__MR18_luxury_boutique_lamp_contour.png"
+  },
+  {
+    "stem": "street_men__MR19_navy_museum_gallery",
+    "src": "street_men__MR19_navy_museum_gallery.webp",
+    "ghost": "street_men__MR19_navy_museum_gallery_ghost.png",
+    "contour": "street_men__MR19_navy_museum_gallery_contour.png"
+  },
+  {
+    "stem": "street_men__MR1_sandstone_wall_lean",
+    "src": "street_men__MR1_sandstone_wall_lean.webp",
+    "ghost": "street_men__MR1_sandstone_wall_lean_ghost.png",
+    "contour": "street_men__MR1_sandstone_wall_lean_contour.png"
+  },
+  {
+    "stem": "street_men__MR20_crimson_gallery_corner",
+    "src": "street_men__MR20_crimson_gallery_corner.webp",
+    "ghost": "street_men__MR20_crimson_gallery_corner_ghost.png",
+    "contour": "street_men__MR20_crimson_gallery_corner_contour.png"
+  },
+  {
+    "stem": "street_men__MR2_carved_doors_burgundy",
+    "src": "street_men__MR2_carved_doors_burgundy.webp",
+    "ghost": "street_men__MR2_carved_doors_burgundy_ghost.png",
+    "contour": "street_men__MR2_carved_doors_burgundy_contour.png"
+  },
+  {
+    "stem": "street_men__MR3_streetlamp_coffee_pause",
+    "src": "street_men__MR3_streetlamp_coffee_pause.webp",
+    "ghost": "street_men__MR3_streetlamp_coffee_pause_ghost.png",
+    "contour": "street_men__MR3_streetlamp_coffee_pause_contour.png"
+  },
+  {
+    "stem": "street_men__MR4_mahogany_doorway_tee",
+    "src": "street_men__MR4_mahogany_doorway_tee.webp",
+    "ghost": "street_men__MR4_mahogany_doorway_tee_ghost.png",
+    "contour": "street_men__MR4_mahogany_doorway_tee_contour.png"
+  },
+  {
+    "stem": "street_men__MR5_white_cafe_facade_stand",
+    "src": "street_men__MR5_white_cafe_facade_stand.webp",
+    "ghost": "street_men__MR5_white_cafe_facade_stand_ghost.png",
+    "contour": "street_men__MR5_white_cafe_facade_stand_contour.png"
+  },
+  {
+    "stem": "street_men__MR6_dusk_railing_leather",
+    "src": "street_men__MR6_dusk_railing_leather.webp",
+    "ghost": "street_men__MR6_dusk_railing_leather_ghost.png",
+    "contour": "street_men__MR6_dusk_railing_leather_contour.png"
+  },
+  {
+    "stem": "street_men__MR7_seoul_streetlamp_hoodie",
+    "src": "street_men__MR7_seoul_streetlamp_hoodie.webp",
+    "ghost": "street_men__MR7_seoul_streetlamp_hoodie_ghost.png",
+    "contour": "street_men__MR7_seoul_streetlamp_hoodie_contour.png"
+  },
+  {
+    "stem": "street_men__MR8_asphalt_high_angle",
+    "src": "street_men__MR8_asphalt_high_angle.webp",
+    "ghost": "street_men__MR8_asphalt_high_angle_ghost.png",
+    "contour": "street_men__MR8_asphalt_high_angle_contour.png"
+  },
+  {
+    "stem": "street_men__MR9_brick_wall_hoodie",
+    "src": "street_men__MR9_brick_wall_hoodie.webp",
+    "ghost": "street_men__MR9_brick_wall_hoodie_ghost.png",
+    "contour": "street_men__MR9_brick_wall_hoodie_contour.png"
+  },
+  {
+    "stem": "together__TG1_parisian_facade_duo",
+    "src": "together__TG1_parisian_facade_duo.webp",
+    "ghost": "together__TG1_parisian_facade_duo_ghost.png",
+    "contour": "together__TG1_parisian_facade_duo_contour.png"
+  },
+  {
+    "stem": "together__TG2_digital_cam_mirror",
+    "src": "together__TG2_digital_cam_mirror.webp",
+    "ghost": "together__TG2_digital_cam_mirror_ghost.png",
+    "contour": "together__TG2_digital_cam_mirror_contour.png"
+  },
+  {
+    "stem": "together__TG3_santorini_domes_back",
+    "src": "together__TG3_santorini_domes_back.webp",
+    "ghost": "together__TG3_santorini_domes_back_ghost.png",
+    "contour": "together__TG3_santorini_domes_back_contour.png"
+  },
+  {
+    "stem": "together__TG5_oia_balcony_smile",
+    "src": "together__TG5_oia_balcony_smile.webp",
+    "ghost": "together__TG5_oia_balcony_smile_ghost.png",
+    "contour": "together__TG5_oia_balcony_smile_contour.png"
+  },
+  {
+    "stem": "travel__T1_seaside_coffee",
+    "src": "travel__T1_seaside_coffee.webp",
+    "ghost": "travel__T1_seaside_coffee_ghost.png",
+    "contour": "travel__T1_seaside_coffee_contour.png"
+  },
+  {
+    "stem": "travel__T2_airport_suitcase",
+    "src": "travel__T2_airport_suitcase.webp",
+    "ghost": "travel__T2_airport_suitcase_ghost.png",
+    "contour": "travel__T2_airport_suitcase_contour.png"
+  },
+  {
+    "stem": "travel__T5_sunset_railing_lean",
+    "src": "travel__T5_sunset_railing_lean.webp",
+    "ghost": "travel__T5_sunset_railing_lean_ghost.png",
+    "contour": "travel__T5_sunset_railing_lean_contour.png"
+  },
+  {
+    "stem": "travel__T6_beach_pier_lookback",
+    "src": "travel__T6_beach_pier_lookback.webp",
+    "ghost": "travel__T6_beach_pier_lookback_ghost.png",
+    "contour": "travel__T6_beach_pier_lookback_contour.png"
+  },
+  {
+    "stem": "travel_men__MT10_santorini_caldera_steps",
+    "src": "travel_men__MT10_santorini_caldera_steps.webp",
+    "ghost": "travel_men__MT10_santorini_caldera_steps_ghost.png",
+    "contour": "travel_men__MT10_santorini_caldera_steps_contour.png"
+  },
+  {
+    "stem": "travel_men__MT11_kyoto_yasaka_twilight",
+    "src": "travel_men__MT11_kyoto_yasaka_twilight.webp",
+    "ghost": "travel_men__MT11_kyoto_yasaka_twilight_ghost.png",
+    "contour": "travel_men__MT11_kyoto_yasaka_twilight_contour.png"
+  },
+  {
+    "stem": "travel_men__MT12_mount_fuji_pagoda",
+    "src": "travel_men__MT12_mount_fuji_pagoda.webp",
+    "ghost": "travel_men__MT12_mount_fuji_pagoda_ghost.png",
+    "contour": "travel_men__MT12_mount_fuji_pagoda_contour.png"
+  },
+  {
+    "stem": "travel_men__MT13_sunrise_mountain_ridge",
+    "src": "travel_men__MT13_sunrise_mountain_ridge.webp",
+    "ghost": "travel_men__MT13_sunrise_mountain_ridge_ghost.png",
+    "contour": "travel_men__MT13_sunrise_mountain_ridge_contour.png"
+  },
+  {
+    "stem": "travel_men__MT1_lake_como_railing",
+    "src": "travel_men__MT1_lake_como_railing.webp",
+    "ghost": "travel_men__MT1_lake_como_railing_ghost.png",
+    "contour": "travel_men__MT1_lake_como_railing_contour.png"
+  },
+  {
+    "stem": "travel_men__MT2_eiffel_bridge_parapet",
+    "src": "travel_men__MT2_eiffel_bridge_parapet.webp",
+    "ghost": "travel_men__MT2_eiffel_bridge_parapet_ghost.png",
+    "contour": "travel_men__MT2_eiffel_bridge_parapet_contour.png"
+  },
+  {
+    "stem": "travel_men__MT3_mediterranean_sunset",
+    "src": "travel_men__MT3_mediterranean_sunset.webp",
+    "ghost": "travel_men__MT3_mediterranean_sunset_ghost.png",
+    "contour": "travel_men__MT3_mediterranean_sunset_contour.png"
+  },
+  {
+    "stem": "travel_men__MT4_roman_colosseum",
+    "src": "travel_men__MT4_roman_colosseum.webp",
+    "ghost": "travel_men__MT4_roman_colosseum_ghost.png",
+    "contour": "travel_men__MT4_roman_colosseum_contour.png"
+  },
+  {
+    "stem": "travel_men__MT5_dusk_ocean_shore",
+    "src": "travel_men__MT5_dusk_ocean_shore.webp",
+    "ghost": "travel_men__MT5_dusk_ocean_shore_ghost.png",
+    "contour": "travel_men__MT5_dusk_ocean_shore_contour.png"
+  },
+  {
+    "stem": "travel_men__MT6_ocean_sunset_balcony",
+    "src": "travel_men__MT6_ocean_sunset_balcony.webp",
+    "ghost": "travel_men__MT6_ocean_sunset_balcony_ghost.png",
+    "contour": "travel_men__MT6_ocean_sunset_balcony_contour.png"
+  },
+  {
+    "stem": "travel_men__MT7_coastal_balcony_linen",
+    "src": "travel_men__MT7_coastal_balcony_linen.webp",
+    "ghost": "travel_men__MT7_coastal_balcony_linen_ghost.png",
+    "contour": "travel_men__MT7_coastal_balcony_linen_contour.png"
+  },
+  {
+    "stem": "travel_men__MT8_santorini_white_wall",
+    "src": "travel_men__MT8_santorini_white_wall.webp",
+    "ghost": "travel_men__MT8_santorini_white_wall_ghost.png",
+    "contour": "travel_men__MT8_santorini_white_wall_contour.png"
+  },
+  {
+    "stem": "travel_men__MT9_santorini_blue_domes",
+    "src": "travel_men__MT9_santorini_blue_domes.webp",
+    "ghost": "travel_men__MT9_santorini_blue_domes_ghost.png",
+    "contour": "travel_men__MT9_santorini_blue_domes_contour.png"
+  },
+  {
+    "stem": "travel_scenic__T2_matterhorn_snow",
+    "src": "travel_scenic__T2_matterhorn_snow.webp",
+    "ghost": "travel_scenic__T2_matterhorn_snow_ghost.png",
+    "contour": "travel_scenic__T2_matterhorn_snow_contour.png"
+  },
+  {
+    "stem": "travel_scenic__T3_santorini_caldera",
+    "src": "travel_scenic__T3_santorini_caldera.webp",
+    "ghost": "travel_scenic__T3_santorini_caldera_ghost.png",
+    "contour": "travel_scenic__T3_santorini_caldera_contour.png"
+  },
+  {
+    "stem": "travel_scenic__T6_seine_eiffel_dusk",
+    "src": "travel_scenic__T6_seine_eiffel_dusk.webp",
+    "ghost": "travel_scenic__T6_seine_eiffel_dusk_ghost.png",
+    "contour": "travel_scenic__T6_seine_eiffel_dusk_contour.png"
+  },
+  {
+    "stem": "travel_scenic__T7_positano_steps",
+    "src": "travel_scenic__T7_positano_steps.webp",
+    "ghost": "travel_scenic__T7_positano_steps_ghost.png",
+    "contour": "travel_scenic__T7_positano_steps_contour.png"
+  },
+  {
+    "stem": "vietnam__V1_vn_patio_cafe",
+    "src": "vietnam__V1_vn_patio_cafe.webp",
+    "ghost": "vietnam__V1_vn_patio_cafe_ghost.png",
+    "contour": "vietnam__V1_vn_patio_cafe_contour.png"
+  },
+  {
+    "stem": "vietnam__V3_alley_coffee_bench",
+    "src": "vietnam__V3_alley_coffee_bench.webp",
+    "ghost": "vietnam__V3_alley_coffee_bench_ghost.png",
+    "contour": "vietnam__V3_alley_coffee_bench_contour.png"
+  },
+  {
+    "stem": "vietnam__V5_candlelit_stone_dining",
+    "src": "vietnam__V5_candlelit_stone_dining.webp",
+    "ghost": "vietnam__V5_candlelit_stone_dining_ghost.png",
+    "contour": "vietnam__V5_candlelit_stone_dining_contour.png"
+  },
+  {
+    "stem": "vietnam__V7_dalat_misty_back",
+    "src": "vietnam__V7_dalat_misty_back.webp",
+    "ghost": "vietnam__V7_dalat_misty_back_ghost.png",
+    "contour": "vietnam__V7_dalat_misty_back_contour.png"
+  },
+  {
+    "stem": "vietnam__V9_phuquoc_sunset_arch",
+    "src": "vietnam__V9_phuquoc_sunset_arch.webp",
+    "ghost": "vietnam__V9_phuquoc_sunset_arch_ghost.png",
+    "contour": "vietnam__V9_phuquoc_sunset_arch_contour.png"
+  }
+]

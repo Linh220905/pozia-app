@@ -1,0 +1,618 @@
+[
+  {
+    "id": "cafe_men/MC10_concrete_cafe_camera",
+    "category": "cafe_men",
+    "stem": "MC10_concrete_cafe_camera",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC10_concrete_cafe_camera_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC10_concrete_cafe_camera_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC11_window_blinds_chin_rest",
+    "category": "cafe_men",
+    "stem": "MC11_window_blinds_chin_rest",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC11_window_blinds_chin_rest_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC11_window_blinds_chin_rest_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC1_sunlit_charcoal_latte",
+    "category": "cafe_men",
+    "stem": "MC1_sunlit_charcoal_latte",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC1_sunlit_charcoal_latte_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC1_sunlit_charcoal_latte_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC3_window_cardigan_cheek",
+    "category": "cafe_men",
+    "stem": "MC3_window_cardigan_cheek",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC3_window_cardigan_cheek_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC3_window_cardigan_cheek_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC4_parisian_bistro_martini",
+    "category": "cafe_men",
+    "stem": "MC4_parisian_bistro_martini",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC4_parisian_bistro_martini_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC4_parisian_bistro_martini_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC5_candlelit_dinner_profile",
+    "category": "cafe_men",
+    "stem": "MC5_candlelit_dinner_profile",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC5_candlelit_dinner_profile_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC5_candlelit_dinner_profile_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC6_night_rooftop_cocktail",
+    "category": "cafe_men",
+    "stem": "MC6_night_rooftop_cocktail",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC6_night_rooftop_cocktail_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC6_night_rooftop_cocktail_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC7_skyline_balcony_wine",
+    "category": "cafe_men",
+    "stem": "MC7_skyline_balcony_wine",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC7_skyline_balcony_wine_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC7_skyline_balcony_wine_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC8_twilight_rooftop_blazer",
+    "category": "cafe_men",
+    "stem": "MC8_twilight_rooftop_blazer",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC8_twilight_rooftop_blazer_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC8_twilight_rooftop_blazer_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "cafe_men/MC9_dubai_marina_terrace",
+    "category": "cafe_men",
+    "stem": "MC9_dubai_marina_terrace",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC9_dubai_marina_terrace_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/cafe_men/MC9_dubai_marina_terrace_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "gym_men/MG1_monochrome_back_flex",
+    "category": "gym_men",
+    "stem": "MG1_monochrome_back_flex",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_men/MG1_monochrome_back_flex_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_men/MG1_monochrome_back_flex_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "gym_men/MG2_bw_equipment_mirror",
+    "category": "gym_men",
+    "stem": "MG2_bw_equipment_mirror",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_men/MG2_bw_equipment_mirror_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_men/MG2_bw_equipment_mirror_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "gym_men/MG5_blue_track_quad_stretch",
+    "category": "gym_men",
+    "stem": "MG5_blue_track_quad_stretch",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_men/MG5_blue_track_quad_stretch_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/gym_men/MG5_blue_track_quad_stretch_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "mirror_men/MM1_arched_polo_fit",
+    "category": "mirror_men",
+    "stem": "MM1_arched_polo_fit",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM1_arched_polo_fit_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM1_arched_polo_fit_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "mirror_men/MM3_oversized_tee_door",
+    "category": "mirror_men",
+    "stem": "MM3_oversized_tee_door",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM3_oversized_tee_door_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM3_oversized_tee_door_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "mirror_men/MM4_korean_watch_tee",
+    "category": "mirror_men",
+    "stem": "MM4_korean_watch_tee",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM4_korean_watch_tee_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM4_korean_watch_tee_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "mirror_men/MM5_city_night_apartment",
+    "category": "mirror_men",
+    "stem": "MM5_city_night_apartment",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM5_city_night_apartment_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM5_city_night_apartment_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "mirror_men/MM6_steel_elevator_sunglasses",
+    "category": "mirror_men",
+    "stem": "MM6_steel_elevator_sunglasses",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM6_steel_elevator_sunglasses_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM6_steel_elevator_sunglasses_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "mirror_men/MM7_hoodie_elevator_selfie",
+    "category": "mirror_men",
+    "stem": "MM7_hoodie_elevator_selfie",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM7_hoodie_elevator_selfie_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/mirror_men/MM7_hoodie_elevator_selfie_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO10_yacht_white_linen",
+    "category": "outdoor_vn_men",
+    "stem": "MO10_yacht_white_linen",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO10_yacht_white_linen_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO10_yacht_white_linen_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO11_palm_trunk_sage_linen",
+    "category": "outdoor_vn_men",
+    "stem": "MO11_palm_trunk_sage_linen",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO11_palm_trunk_sage_linen_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO11_palm_trunk_sage_linen_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO2_tropical_leaf_vn_cafe",
+    "category": "outdoor_vn_men",
+    "stem": "MO2_tropical_leaf_vn_cafe",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO2_tropical_leaf_vn_cafe_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO2_tropical_leaf_vn_cafe_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO3_white_linen_coastal",
+    "category": "outdoor_vn_men",
+    "stem": "MO3_white_linen_coastal",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO3_white_linen_coastal_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO3_white_linen_coastal_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO5_dusk_shoreline_arms",
+    "category": "outdoor_vn_men",
+    "stem": "MO5_dusk_shoreline_arms",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO5_dusk_shoreline_arms_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO5_dusk_shoreline_arms_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO6_infinity_pool_palms",
+    "category": "outdoor_vn_men",
+    "stem": "MO6_infinity_pool_palms",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO6_infinity_pool_palms_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO6_infinity_pool_palms_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO7_overhead_pool_cocktail",
+    "category": "outdoor_vn_men",
+    "stem": "MO7_overhead_pool_cocktail",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO7_overhead_pool_cocktail_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO7_overhead_pool_cocktail_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO8_rooftop_pool_frangipani",
+    "category": "outdoor_vn_men",
+    "stem": "MO8_rooftop_pool_frangipani",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO8_rooftop_pool_frangipani_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO8_rooftop_pool_frangipani_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "outdoor_vn_men/MO9_yacht_bow_ocean_recline",
+    "category": "outdoor_vn_men",
+    "stem": "MO9_yacht_bow_ocean_recline",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO9_yacht_bow_ocean_recline_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/outdoor_vn_men/MO9_yacht_bow_ocean_recline_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "selfie_men/MF2_golden_crewneck_car",
+    "category": "selfie_men",
+    "stem": "MF2_golden_crewneck_car",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF2_golden_crewneck_car_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF2_golden_crewneck_car_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "selfie_men/MF3_sunlit_car_head_tilt",
+    "category": "selfie_men",
+    "stem": "MF3_sunlit_car_head_tilt",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF3_sunlit_car_head_tilt_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF3_sunlit_car_head_tilt_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "selfie_men/MF4_outdoor_greenery_cap",
+    "category": "selfie_men",
+    "stem": "MF4_outdoor_greenery_cap",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF4_outdoor_greenery_cap_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF4_outdoor_greenery_cap_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "selfie_men/MF5_sunlit_hoodie_window",
+    "category": "selfie_men",
+    "stem": "MF5_sunlit_hoodie_window",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF5_sunlit_hoodie_window_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/selfie_men/MF5_sunlit_hoodie_window_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS10_golden_beach_linen",
+    "category": "sitting_men",
+    "stem": "MS10_golden_beach_linen",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS10_golden_beach_linen_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS10_golden_beach_linen_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS11_night_sports_car_lean",
+    "category": "sitting_men",
+    "stem": "MS11_night_sports_car_lean",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS11_night_sports_car_lean_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS11_night_sports_car_lean_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS12_luxury_hotel_armchair",
+    "category": "sitting_men",
+    "stem": "MS12_luxury_hotel_armchair",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS12_luxury_hotel_armchair_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS12_luxury_hotel_armchair_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS1_marble_stair_white_shirt",
+    "category": "sitting_men",
+    "stem": "MS1_marble_stair_white_shirt",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS1_marble_stair_white_shirt_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS1_marble_stair_white_shirt_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS2_steel_railed_steps",
+    "category": "sitting_men",
+    "stem": "MS2_steel_railed_steps",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS2_steel_railed_steps_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS2_steel_railed_steps_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS3_cream_linen_sofa",
+    "category": "sitting_men",
+    "stem": "MS3_cream_linen_sofa",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS3_cream_linen_sofa_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS3_cream_linen_sofa_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS4_espresso_leather_sofa",
+    "category": "sitting_men",
+    "stem": "MS4_espresso_leather_sofa",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS4_espresso_leather_sofa_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS4_espresso_leather_sofa_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS5_cognac_armchair_studio",
+    "category": "sitting_men",
+    "stem": "MS5_cognac_armchair_studio",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS5_cognac_armchair_studio_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS5_cognac_armchair_studio_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS6_rooftop_glass_coffee",
+    "category": "sitting_men",
+    "stem": "MS6_rooftop_glass_coffee",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS6_rooftop_glass_coffee_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS6_rooftop_glass_coffee_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS7_sunset_skyline_balcony",
+    "category": "sitting_men",
+    "stem": "MS7_sunset_skyline_balcony",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS7_sunset_skyline_balcony_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS7_sunset_skyline_balcony_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS8_dusk_sand_seated_side",
+    "category": "sitting_men",
+    "stem": "MS8_dusk_sand_seated_side",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS8_dusk_sand_seated_side_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS8_dusk_sand_seated_side_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "sitting_men/MS9_sunset_beach_knee_hug",
+    "category": "sitting_men",
+    "stem": "MS9_sunset_beach_knee_hug",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS9_sunset_beach_knee_hug_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/sitting_men/MS9_sunset_beach_knee_hug_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR10_burgundy_concrete_wall",
+    "category": "street_men",
+    "stem": "MR10_burgundy_concrete_wall",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR10_burgundy_concrete_wall_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR10_burgundy_concrete_wall_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR11_stone_facade_burgundy",
+    "category": "street_men",
+    "stem": "MR11_stone_facade_burgundy",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR11_stone_facade_burgundy_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR11_stone_facade_burgundy_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR12_burgundy_three_piece_suit",
+    "category": "street_men",
+    "stem": "MR12_burgundy_three_piece_suit",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR12_burgundy_three_piece_suit_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR12_burgundy_three_piece_suit_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR13_dark_overcoat_terrace",
+    "category": "street_men",
+    "stem": "MR13_dark_overcoat_terrace",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR13_dark_overcoat_terrace_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR13_dark_overcoat_terrace_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR14_black_overcoat_stairs",
+    "category": "street_men",
+    "stem": "MR14_black_overcoat_stairs",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR14_black_overcoat_stairs_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR14_black_overcoat_stairs_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR15_navy_wool_coat_steps",
+    "category": "street_men",
+    "stem": "MR15_navy_wool_coat_steps",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR15_navy_wool_coat_steps_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR15_navy_wool_coat_steps_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR16_canary_wharf_bench",
+    "category": "street_men",
+    "stem": "MR16_canary_wharf_bench",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR16_canary_wharf_bench_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR16_canary_wharf_bench_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR17_downtown_crosswalk_pole",
+    "category": "street_men",
+    "stem": "MR17_downtown_crosswalk_pole",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR17_downtown_crosswalk_pole_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR17_downtown_crosswalk_pole_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR18_luxury_boutique_lamp",
+    "category": "street_men",
+    "stem": "MR18_luxury_boutique_lamp",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR18_luxury_boutique_lamp_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR18_luxury_boutique_lamp_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR19_navy_museum_gallery",
+    "category": "street_men",
+    "stem": "MR19_navy_museum_gallery",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR19_navy_museum_gallery_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR19_navy_museum_gallery_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR1_sandstone_wall_lean",
+    "category": "street_men",
+    "stem": "MR1_sandstone_wall_lean",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR1_sandstone_wall_lean_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR1_sandstone_wall_lean_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR20_crimson_gallery_corner",
+    "category": "street_men",
+    "stem": "MR20_crimson_gallery_corner",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR20_crimson_gallery_corner_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR20_crimson_gallery_corner_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR2_carved_doors_burgundy",
+    "category": "street_men",
+    "stem": "MR2_carved_doors_burgundy",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR2_carved_doors_burgundy_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR2_carved_doors_burgundy_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR3_streetlamp_coffee_pause",
+    "category": "street_men",
+    "stem": "MR3_streetlamp_coffee_pause",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR3_streetlamp_coffee_pause_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR3_streetlamp_coffee_pause_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR4_mahogany_doorway_tee",
+    "category": "street_men",
+    "stem": "MR4_mahogany_doorway_tee",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR4_mahogany_doorway_tee_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR4_mahogany_doorway_tee_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR5_white_cafe_facade_stand",
+    "category": "street_men",
+    "stem": "MR5_white_cafe_facade_stand",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR5_white_cafe_facade_stand_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR5_white_cafe_facade_stand_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR6_dusk_railing_leather",
+    "category": "street_men",
+    "stem": "MR6_dusk_railing_leather",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR6_dusk_railing_leather_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR6_dusk_railing_leather_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR7_seoul_streetlamp_hoodie",
+    "category": "street_men",
+    "stem": "MR7_seoul_streetlamp_hoodie",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR7_seoul_streetlamp_hoodie_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR7_seoul_streetlamp_hoodie_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR8_asphalt_high_angle",
+    "category": "street_men",
+    "stem": "MR8_asphalt_high_angle",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR8_asphalt_high_angle_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR8_asphalt_high_angle_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "street_men/MR9_brick_wall_hoodie",
+    "category": "street_men",
+    "stem": "MR9_brick_wall_hoodie",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR9_brick_wall_hoodie_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/street_men/MR9_brick_wall_hoodie_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT10_santorini_caldera_steps",
+    "category": "travel_men",
+    "stem": "MT10_santorini_caldera_steps",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT10_santorini_caldera_steps_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT10_santorini_caldera_steps_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT11_kyoto_yasaka_twilight",
+    "category": "travel_men",
+    "stem": "MT11_kyoto_yasaka_twilight",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT11_kyoto_yasaka_twilight_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT11_kyoto_yasaka_twilight_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT12_mount_fuji_pagoda",
+    "category": "travel_men",
+    "stem": "MT12_mount_fuji_pagoda",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT12_mount_fuji_pagoda_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT12_mount_fuji_pagoda_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT13_sunrise_mountain_ridge",
+    "category": "travel_men",
+    "stem": "MT13_sunrise_mountain_ridge",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT13_sunrise_mountain_ridge_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT13_sunrise_mountain_ridge_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT1_lake_como_railing",
+    "category": "travel_men",
+    "stem": "MT1_lake_como_railing",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT1_lake_como_railing_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT1_lake_como_railing_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT2_eiffel_bridge_parapet",
+    "category": "travel_men",
+    "stem": "MT2_eiffel_bridge_parapet",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT2_eiffel_bridge_parapet_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT2_eiffel_bridge_parapet_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT3_mediterranean_sunset",
+    "category": "travel_men",
+    "stem": "MT3_mediterranean_sunset",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT3_mediterranean_sunset_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT3_mediterranean_sunset_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT4_roman_colosseum",
+    "category": "travel_men",
+    "stem": "MT4_roman_colosseum",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT4_roman_colosseum_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT4_roman_colosseum_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT5_dusk_ocean_shore",
+    "category": "travel_men",
+    "stem": "MT5_dusk_ocean_shore",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT5_dusk_ocean_shore_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT5_dusk_ocean_shore_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT6_ocean_sunset_balcony",
+    "category": "travel_men",
+    "stem": "MT6_ocean_sunset_balcony",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT6_ocean_sunset_balcony_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT6_ocean_sunset_balcony_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT7_coastal_balcony_linen",
+    "category": "travel_men",
+    "stem": "MT7_coastal_balcony_linen",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT7_coastal_balcony_linen_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT7_coastal_balcony_linen_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT8_santorini_white_wall",
+    "category": "travel_men",
+    "stem": "MT8_santorini_white_wall",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT8_santorini_white_wall_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT8_santorini_white_wall_mannequin.webp",
+    "status": "done"
+  },
+  {
+    "id": "travel_men/MT9_santorini_blue_domes",
+    "category": "travel_men",
+    "stem": "MT9_santorini_blue_domes",
+    "original": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT9_santorini_blue_domes_original.jpg",
+    "mannequin": "/home/linh/Documents/Pozio/assets/pose_pairs/travel_men/MT9_santorini_blue_domes_mannequin.webp",
+    "status": "done"
+  }
+]
