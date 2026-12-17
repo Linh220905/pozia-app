@@ -9,6 +9,7 @@
     "userInterfaceStyle": "dark",
     "backgroundColor": "#0B0B0B",
     "ios": {
+      "bundleIdentifier": "com.pozia.pozia",
       "icon": "./assets/expo.icon",
       "supportsTablet": false,
       "infoPlist": {
