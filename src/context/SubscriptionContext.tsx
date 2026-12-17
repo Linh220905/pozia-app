@@ -8,7 +8,6 @@ interface SubscriptionContextValue {
   isLoading: boolean;
   unlockPro: () => Promise<void>;
   restorePurchases: () => Promise<boolean>;
-  toggleProDev: () => Promise<void>;
 }
 
 const SubscriptionContext = createContext<SubscriptionContextValue | undefined>(undefined);
@@ -46,14 +45,6 @@ export function SubscriptionProvider({ children }: { children: React.ReactNode }
     return restored;
   }, []);
 
-  const toggleProDev = useCallback(async () => {
-    setIsPro((prev) => {
-      const next = !prev;
-      AsyncStorage.setItem(PRO_STORAGE_KEY, next ? 'true' : 'false').catch(() => {});
-      return next;
-    });
-  }, []);
-
   return (
     <SubscriptionContext.Provider
       value={{
@@ -61,7 +52,6 @@ export function SubscriptionProvider({ children }: { children: React.ReactNode }
         isLoading,
         unlockPro,
         restorePurchases,
-        toggleProDev,
       }}
     >
       {children}

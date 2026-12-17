@@ -26,7 +26,7 @@ export function SettingsModal({
   onOpenPaywall,
   onReplayOnboarding,
 }: SettingsModalProps) {
-  const { isPro, restorePurchases, toggleProDev } = useSubscription();
+  const { isPro, restorePurchases } = useSubscription();
   const { resetOnboarding } = useAppState();
   const [notice, setNotice] = useState<string | null>(null);
 
@@ -89,37 +89,6 @@ export function SettingsModal({
                 <View style={styles.rowLeft}>
                   <Ionicons name="refresh-outline" size={19} color={COLORS.textPrimary} />
                   <Text style={styles.rowTitle}>Restore Purchases</Text>
-                </View>
-                <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
-              </Pressable>
-            </View>
-          </View>
-
-          <View style={styles.section}>
-            <Text style={styles.sectionLabel}>TESTING & DEVELOPER</Text>
-            <View style={styles.group}>
-              <View style={styles.row}>
-                <View style={styles.rowLeft}>
-                  <Ionicons name="code-slash-outline" size={19} color={COLORS.textPrimary} />
-                  <Text style={styles.rowTitle}>Developer: Toggle Pro Mode</Text>
-                </View>
-                <Switch
-                  value={isPro}
-                  onValueChange={toggleProDev}
-                  trackColor={{ false: '#2C2C2E', true: COLORS.rose }}
-                  thumbColor="#FFFFFF"
-                />
-              </View>
-
-              <View style={styles.divider} />
-
-              <Pressable
-                onPress={handleReplay}
-                style={({ pressed }) => [styles.row, pressed && styles.rowPressed]}
-              >
-                <View style={styles.rowLeft}>
-                  <Ionicons name="play-back-outline" size={19} color={COLORS.textPrimary} />
-                  <Text style={styles.rowTitle}>Replay Onboarding</Text>
                 </View>
                 <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
               </Pressable>

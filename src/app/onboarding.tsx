@@ -35,6 +35,8 @@ const EMPTY_CAFE = require("../../assets/onboarding/empty_cafe.webp");
 const OCCASION_STREET = require("../../assets/onboarding/occasion_street.webp");
 const OCCASION_COUPLE = require("../../assets/onboarding/occasion_couple.webp");
 const OCCASION_MIRROR = require("../../assets/onboarding/occasion_mirror.webp");
+const OCCASION_TRAVEL = require("../../assets/onboarding/occasion_travel.webp");
+const OCCASION_CAFE = require("../../assets/onboarding/occasion_cafe.webp");
 const STUDIO_SOLO = require("../../assets/onboarding/studio_solo.webp");
 const STUDIO_FRIENDS = require("../../assets/onboarding/studio_friends.webp");
 const STUDIO_COUPLE = require("../../assets/onboarding/studio_couple.webp");
@@ -1146,8 +1148,8 @@ export default function OnboardingScreen() {
             >
               {OCCASION_CARDS.map((card, idx) => {
                 const realPhotos = [
-                  HOOK_AFTER,
-                  PAYWALL_AFTER,
+                  OCCASION_TRAVEL,
+                  OCCASION_CAFE,
                   OCCASION_STREET,
                   OCCASION_COUPLE,
                   OCCASION_MIRROR,

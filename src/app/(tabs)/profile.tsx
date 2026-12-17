@@ -20,16 +20,10 @@ import { useSubscription } from '@/context/SubscriptionContext';
 import { POSES } from '@/data/poses';
 
 export default function ProfileScreen() {
-  const { isPro, restorePurchases, toggleProDev } = useSubscription();
-  const { bookmarkedIds, boards, resetOnboarding, clearAllData } = useAppState();
+  const { isPro } = useSubscription();
+  const { bookmarkedIds, boards, clearAllData } = useAppState();
   const [paywallVisible, setPaywallVisible] = useState(false);
   const [legalDoc, setLegalDoc] = useState<LegalDocType | null>(null);
-  const [notice, setNotice] = useState<string | null>(null);
-
-  const handleRestore = async () => {
-    const ok = await restorePurchases();
-    setNotice(ok ? 'Đã khôi phục Pozia Pro!' : 'Chưa tìm thấy gói Pro trên thiết bị này.');
-  };
 
   const handleDeleteData = () => {
     Alert.alert(
@@ -49,11 +43,6 @@ export default function ProfileScreen() {
     );
   };
 
-  const handleReplayOnboarding = async () => {
-    await resetOnboarding();
-    router.replace('/onboarding');
-  };
-
   return (
     <SafeAreaView style={styles.container}>
       <ScrollView
@@ -64,7 +53,6 @@ export default function ProfileScreen() {
           <PoziaLogo size={42} />
           <View>
             <Text style={styles.title}>Hồ sơ Pozia</Text>
-            <Text style={styles.subtitle}>Studio tạo dáng 100% Offline</Text>
           </View>
         </View>
 
@@ -97,51 +85,6 @@ export default function ProfileScreen() {
                 <Text style={styles.rowTitle}>
                   {isPro ? 'Pozia Pro đang kích hoạt' : 'Nâng cấp Pozia Pro'}
                 </Text>
-              </View>
-              <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
-            </Pressable>
-
-            <View style={styles.divider} />
-
-            <Pressable
-              onPress={handleRestore}
-              style={({ pressed }) => [styles.row, pressed && styles.rowPressed]}
-            >
-              <View style={styles.rowLeft}>
-                <Ionicons name="refresh-outline" size={20} color={COLORS.textPrimary} />
-                <Text style={styles.rowTitle}>Khôi phục giao dịch</Text>
-              </View>
-              <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
-            </Pressable>
-          </View>
-        </View>
-
-        {/* Developer Section */}
-        <View style={styles.section}>
-          <Text style={styles.sectionLabel}>KIỂM THỬ & NHÀ PHÁT TRIỂN</Text>
-          <View style={styles.group}>
-            <View style={styles.row}>
-              <View style={styles.rowLeft}>
-                <Ionicons name="code-slash-outline" size={20} color={COLORS.textPrimary} />
-                <Text style={styles.rowTitle}>Bật chế độ Pro (Dev)</Text>
-              </View>
-              <Switch
-                value={isPro}
-                onValueChange={toggleProDev}
-                trackColor={{ false: '#E5E5EA', true: COLORS.rose }}
-                thumbColor="#FFFFFF"
-              />
-            </View>
-
-            <View style={styles.divider} />
-
-            <Pressable
-              onPress={handleReplayOnboarding}
-              style={({ pressed }) => [styles.row, pressed && styles.rowPressed]}
-            >
-              <View style={styles.rowLeft}>
-                <Ionicons name="play-back-outline" size={20} color={COLORS.textPrimary} />
-                <Text style={styles.rowTitle}>Xem lại màn hình Onboarding</Text>
               </View>
               <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
             </Pressable>
@@ -193,7 +136,6 @@ export default function ProfileScreen() {
           </View>
         </View>
 
-        {notice ? <Text style={styles.notice}>{notice}</Text> : null}
       </ScrollView>
 
       <PaywallModal visible={paywallVisible} onClose={() => setPaywallVisible(false)} />

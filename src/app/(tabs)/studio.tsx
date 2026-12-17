@@ -4,13 +4,13 @@ import React from 'react';
 import {
   Image,
   Pressable,
-  SafeAreaView,
   ScrollView,
   StyleSheet,
   Text,
   View,
 } from 'react-native';
-import { COLORS, RADIUS, SPACING, TYPOGRAPHY } from '@/constants/design';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { COLORS, RADIUS, SPACING } from '@/constants/design';
 import {
   useAppState,
   type LookPreset,
@@ -27,15 +27,16 @@ const RING_OPTIONS: { id: RingLightColor; label: string; swatch: string }[] = [
 ];
 
 const LOOK_OPTIONS: { id: LookPreset; label: string; desc: string }[] = [
-  { id: 'original', label: 'Gốc', desc: 'Màu tự nhiên' },
+  { id: 'original', label: 'Gốc', desc: 'Tự nhiên' },
   { id: 'clean', label: 'Trong trẻo', desc: 'Sáng nhẹ' },
-  { id: 'film', label: 'Film', desc: 'Ấm cổ điển' },
+  { id: 'film', label: 'Film', desc: 'Ấm áp' },
   { id: 'golden', label: 'Nắng vàng', desc: 'Giờ vàng' },
   { id: 'moody', label: 'Trầm', desc: 'Tương phản' },
-  { id: 'noir', label: 'Đen tối', desc: 'Nghệ thuật' },
+  { id: 'noir', label: 'Đen trắng', desc: 'Cổ điển' },
 ];
 
 export default function StudioScreen() {
+  const insets = useSafeAreaInsets();
   const {
     ringLight,
     setRingLight,
@@ -45,41 +46,40 @@ export default function StudioScreen() {
   } = useAppState();
 
   return (
-    <SafeAreaView style={styles.container}>
+    <View style={[styles.container, { paddingTop: insets.top + 8 }]}>
       <ScrollView
-        contentContainerStyle={styles.scrollContent}
+        contentContainerStyle={[
+          styles.scrollContent,
+          { paddingBottom: insets.bottom + 110 },
+        ]}
         showsVerticalScrollIndicator={false}
       >
         <Text style={styles.screenTitle}>Studio</Text>
         <Text style={styles.screenSub}>
-          Tùy chỉnh khung ma-nơ-canh, đèn viền & bộ lọc màu offline 100%.
+          Thiết lập ánh sáng và bộ lọc màu trước khi chụp.
         </Text>
 
         {/* Hero Launch Card */}
         <View style={styles.heroCard}>
-          <View style={styles.heroBadge}>
-            <View style={styles.roseDot} />
-            <Text style={styles.heroBadgeText}>100% TRÊN THIẾT BỊ</Text>
-          </View>
-          <Text style={styles.heroTitle}>Mở Camera Studio</Text>
+          <Text style={styles.heroTitle}>Camera Studio</Text>
           <Text style={styles.heroDesc}>
-            Chuyển nhanh giữa Ma-nơ-canh trong suốt và Viền nét trắng kèm hẹn giờ.
+            Khung ma-nơ-canh, viền nét và hẹn giờ chụp tự động.
           </Text>
           <Pressable
             onPress={() => router.push('/camera')}
-            style={({ pressed }) => [styles.heroBtn, pressed && { opacity: 0.88 }]}
+            style={({ pressed }) => [
+              styles.heroBtn,
+              pressed && { opacity: 0.88 },
+            ]}
           >
             <Ionicons name="camera" size={18} color="#0B0B0B" />
-            <Text style={styles.heroBtnText}>Mở Camera ngay</Text>
+            <Text style={styles.heroBtnText}>Mở Camera</Text>
           </Pressable>
         </View>
 
         {/* Ring Light Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Đèn viền màn hình (Ring Light)</Text>
-          <Text style={styles.sectionSub}>
-            Hắt sáng dịu quanh màn hình khi chụp selfie quán cafe tối.
-          </Text>
+          <Text style={styles.sectionTitle}>Đèn viền màn hình</Text>
           <View style={styles.chipsGrid}>
             {RING_OPTIONS.map((opt) => {
               const active = ringLight === opt.id;
@@ -93,10 +93,15 @@ export default function StudioScreen() {
                     style={[
                       styles.swatch,
                       { backgroundColor: opt.swatch },
-                      opt.id === 'white' && { borderWidth: 1, borderColor: COLORS.border },
+                      opt.id === 'white' && {
+                        borderWidth: 1,
+                        borderColor: COLORS.border,
+                      },
                     ]}
                   />
-                  <Text style={[styles.chipText, active && styles.chipTextActive]}>
+                  <Text
+                    style={[styles.chipText, active && styles.chipTextActive]}
+                  >
                     {opt.label}
                   </Text>
                 </Pressable>
@@ -107,10 +112,7 @@ export default function StudioScreen() {
 
         {/* Looks Filter Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Bộ lọc màu (Looks)</Text>
-          <Text style={styles.sectionSub}>
-            Áp dụng tông màu trực tiếp lên khung ngắm khi căn góc.
-          </Text>
+          <Text style={styles.sectionTitle}>Bộ lọc màu</Text>
           <View style={styles.looksGrid}>
             {LOOK_OPTIONS.map((opt) => {
               const active = lookPreset === opt.id;
@@ -120,7 +122,9 @@ export default function StudioScreen() {
                   onPress={() => setLookPreset(opt.id)}
                   style={[styles.lookCard, active && styles.lookCardActive]}
                 >
-                  <Text style={[styles.lookTitle, active && { color: '#FFFFFF' }]}>
+                  <Text
+                    style={[styles.lookTitle, active && { color: '#FFFFFF' }]}
+                  >
                     {opt.label}
                   </Text>
                   <Text
@@ -149,7 +153,7 @@ export default function StudioScreen() {
           </View>
         ) : null}
       </ScrollView>
-    </SafeAreaView>
+    </View>
   );
 }
 
@@ -157,49 +161,67 @@ const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: COLORS.bg },
   scrollContent: {
     paddingHorizontal: SPACING.lg,
-    paddingTop: SPACING.md,
-    paddingBottom: 120,
-    gap: SPACING.lg,
+    paddingTop: SPACING.sm,
   },
-  screenTitle: { ...TYPOGRAPHY.hero, color: COLORS.textPrimary },
-  screenSub: { ...TYPOGRAPHY.body, color: COLORS.textSecondary, marginTop: -12 },
+  screenTitle: {
+    fontSize: 30,
+    fontWeight: '800',
+    letterSpacing: -0.6,
+    color: COLORS.textPrimary,
+  },
+  screenSub: {
+    fontSize: 14.5,
+    color: COLORS.textSecondary,
+    marginTop: 4,
+    marginBottom: 20,
+  },
   heroCard: {
-    backgroundColor: '#0B0B0B',
+    backgroundColor: COLORS.darkBg,
     borderRadius: RADIUS.xl,
-    padding: SPACING.lg,
-    gap: 10,
+    padding: 22,
+    marginBottom: 28,
   },
-  heroBadge: {
-    alignSelf: 'flex-start',
-    flexDirection: 'row',
-    alignItems: 'center',
-    gap: 6,
-    backgroundColor: 'rgba(244,165,184,0.16)',
-    borderWidth: 1,
-    borderColor: 'rgba(244,165,184,0.35)',
-    paddingHorizontal: 10,
-    paddingVertical: 4,
-    borderRadius: RADIUS.pill,
+  heroTitle: {
+    fontSize: 22,
+    fontWeight: '700',
+    color: '#FFFFFF',
+    letterSpacing: -0.4,
   },
-  roseDot: { width: 6, height: 6, borderRadius: 3, backgroundColor: COLORS.rose },
-  heroBadgeText: { ...TYPOGRAPHY.overline, color: COLORS.roseBright },
-  heroTitle: { ...TYPOGRAPHY.title1, color: '#FFFFFF', marginTop: 4 },
-  heroDesc: { ...TYPOGRAPHY.body, fontSize: 14, color: '#AEAEB2' },
-  heroBtn: {
+  heroDesc: {
+    fontSize: 14,
+    lineHeight: 20,
+    color: 'rgba(255,255,255,0.7)',
     marginTop: 6,
-    backgroundColor: '#FFFFFF',
-    borderRadius: RADIUS.pill,
-    paddingVertical: 14,
+    marginBottom: 18,
+  },
+  heroBtn: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'center',
     gap: 8,
+    backgroundColor: '#FFFFFF',
+    paddingVertical: 14,
+    borderRadius: RADIUS.pill,
   },
-  heroBtnText: { ...TYPOGRAPHY.headline, color: '#0B0B0B', fontWeight: '700' },
-  section: { gap: 8 },
-  sectionTitle: { ...TYPOGRAPHY.title2, color: COLORS.textPrimary },
-  sectionSub: { ...TYPOGRAPHY.caption, color: COLORS.textSecondary },
-  chipsGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 4 },
+  heroBtnText: {
+    fontSize: 15,
+    fontWeight: '700',
+    color: '#0B0B0B',
+  },
+  section: {
+    marginBottom: 26,
+  },
+  sectionTitle: {
+    fontSize: 17,
+    fontWeight: '700',
+    color: COLORS.textPrimary,
+    marginBottom: 12,
+  },
+  chipsGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 10,
+  },
   ringChip: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -208,36 +230,51 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderRadius: RADIUS.pill,
     backgroundColor: COLORS.surface,
-    borderWidth: 1,
-    borderColor: COLORS.border,
   },
   ringChipActive: {
-    backgroundColor: '#0B0B0B',
-    borderColor: '#0B0B0B',
+    backgroundColor: COLORS.textPrimary,
   },
-  swatch: { width: 16, height: 16, borderRadius: 8 },
-  chipText: { ...TYPOGRAPHY.caption, fontSize: 13, color: COLORS.textPrimary, fontWeight: '600' },
-  chipTextActive: { color: '#FFFFFF' },
-  looksGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 4 },
+  swatch: {
+    width: 14,
+    height: 14,
+    borderRadius: 7,
+  },
+  chipText: {
+    fontSize: 13.5,
+    fontWeight: '600',
+    color: COLORS.textPrimary,
+  },
+  chipTextActive: {
+    color: '#FFFFFF',
+  },
+  looksGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    gap: 10,
+  },
   lookCard: {
-    width: '31%',
+    width: '31.3%',
     backgroundColor: COLORS.surface,
     borderRadius: RADIUS.md,
-    borderWidth: 1,
-    borderColor: COLORS.border,
-    padding: 12,
-    gap: 2,
+    paddingVertical: 14,
+    paddingHorizontal: 12,
   },
   lookCardActive: {
-    backgroundColor: '#0B0B0B',
-    borderColor: '#0B0B0B',
+    backgroundColor: COLORS.textPrimary,
   },
-  lookTitle: { ...TYPOGRAPHY.headline, fontSize: 14, color: COLORS.textPrimary },
-  lookDesc: { fontSize: 11, color: COLORS.textSecondary },
+  lookTitle: {
+    fontSize: 14,
+    fontWeight: '700',
+    color: COLORS.textPrimary,
+  },
+  lookDesc: {
+    fontSize: 12,
+    color: COLORS.textSecondary,
+    marginTop: 2,
+  },
   latestImage: {
     width: '100%',
-    height: 280,
+    height: 220,
     borderRadius: RADIUS.lg,
-    backgroundColor: COLORS.surface,
   },
 });
