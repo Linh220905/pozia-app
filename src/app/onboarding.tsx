@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
+  ActivityIndicator,
   Dimensions,
   Image,
   Pressable,
@@ -238,7 +239,9 @@ export default function OnboardingScreen() {
   const insets = useSafeAreaInsets();
   const { completeOnboarding, setPreferredCategories, setPreferredGender } =
     useAppState();
-  const { unlockPro } = useSubscription();
+  const { isPurchasing, weeklyPackage, yearlyPackage, purchasePlan } =
+    useSubscription();
+  const [purchaseError, setPurchaseError] = useState<string | null>(null);
 
   const [step, setStep] = useState(0);
   const [hookIdx, setHookIdx] = useState(0);
@@ -631,7 +634,9 @@ export default function OnboardingScreen() {
                   )}
                 </View>
               </View>
-              <Text style={styles.planPrice}>49.000đ</Text>
+              <Text style={styles.planPrice}>
+                {weeklyPackage?.product.priceString ?? "49.000đ"}
+              </Text>
               <Text style={styles.planUnit}>mỗi tuần</Text>
               <Text style={styles.planFoot}>Không ràng buộc</Text>
             </Pressable>
@@ -659,7 +664,9 @@ export default function OnboardingScreen() {
                   )}
                 </View>
               </View>
-              <Text style={styles.planPrice}>299.000đ</Text>
+              <Text style={styles.planPrice}>
+                {yearlyPackage?.product.priceString ?? "299.000đ"}
+              </Text>
               <Text style={styles.planUnit}>mỗi năm</Text>
               <Text style={styles.planFoot}>≈ 5.750đ / tuần</Text>
             </Pressable>
@@ -673,16 +680,29 @@ export default function OnboardingScreen() {
             />
             <Text style={styles.cancelText}>Hủy bất cứ lúc nào</Text>
           </View>
+          {purchaseError && (
+            <Text style={styles.purchaseErrorText}>{purchaseError}</Text>
+          )}
         </ScrollView>
 
         <Pressable
-          style={styles.darkCtaBtn}
-          onPress={() => {
-            unlockPro();
-            finishOnboarding();
+          style={[styles.darkCtaBtn, isPurchasing && { opacity: 0.7 }]}
+          disabled={isPurchasing}
+          onPress={async () => {
+            setPurchaseError(null);
+            const result = await purchasePlan(selectedPlan);
+            if (result.success) {
+              finishOnboarding();
+            } else if (!result.cancelled && result.error) {
+              setPurchaseError(result.error);
+            }
           }}
         >
-          <Text style={styles.darkCtaText}>Tiếp tục</Text>
+          {isPurchasing ? (
+            <ActivityIndicator color="#FFFFFF" />
+          ) : (
+            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+          )}
         </Pressable>
 
         <Text style={styles.downloadsText}>500.000+ lượt tải</Text>
@@ -2533,5 +2553,11 @@ const styles = StyleSheet.create({
   legalDot: {
     fontSize: 11.5,
     color: OB.muted,
+  },
+  purchaseErrorText: {
+    fontSize: 12.5,
+    color: OB.wine,
+    textAlign: "center",
+    marginTop: 6,
   },
 });

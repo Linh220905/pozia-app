@@ -11,6 +11,7 @@ workflows:
         bundle_identifier: com.pozia.pozia
       vars:
         BUNDLE_ID: "com.pozia.pozia"
+        EXPO_PUBLIC_REVENUECAT_IOS_KEY: "appl_YWWaBlzWpFgwtyWUgaKlOVriQJq"
       node: 22
       xcode: latest
       cocoapods: default

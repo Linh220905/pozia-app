@@ -1,6 +1,7 @@
 import { Ionicons } from "@expo/vector-icons";
 import React, { useEffect, useState } from "react";
 import {
+  ActivityIndicator,
   Dimensions,
   Image,
   Modal,
@@ -13,7 +14,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Animated, { FadeIn } from "react-native-reanimated";
 import { LegalModal, type LegalDocType } from "@/components/LegalModal";
-import { useSubscription } from "@/context/SubscriptionContext";
+import { type PlanId, useSubscription } from "@/context/SubscriptionContext";
 
 const PAYWALL_BEFORE = require("../../assets/onboarding/paywall_before.webp");
 const PAYWALL_AFTER = require("../../assets/onboarding/paywall_after.webp");
@@ -38,15 +39,19 @@ interface PaywallModalProps {
   closeLabel?: string;
 }
 
-type PlanId = "yearly" | "weekly";
-
 export function PaywallModal({
   visible,
   onClose,
   onUnlocked,
 }: PaywallModalProps) {
   const insets = useSafeAreaInsets();
-  const { unlockPro, restorePurchases } = useSubscription();
+  const {
+    isPurchasing,
+    weeklyPackage,
+    yearlyPackage,
+    purchasePlan,
+    restorePurchases,
+  } = useSubscription();
   const [selectedPlan, setSelectedPlan] = useState<PlanId>("yearly");
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
   const [showClose, setShowClose] = useState(false);
@@ -64,9 +69,14 @@ export function PaywallModal({
   }, [visible]);
 
   const handleUnlock = async () => {
-    await unlockPro();
-    onUnlocked?.();
-    onClose();
+    setStatusMessage(null);
+    const result = await purchasePlan(selectedPlan);
+    if (result.success) {
+      onUnlocked?.();
+      onClose();
+    } else if (!result.cancelled && result.error) {
+      setStatusMessage(result.error);
+    }
   };
 
   const handleRestore = async () => {
@@ -177,7 +187,9 @@ export function PaywallModal({
                   )}
                 </View>
               </View>
-              <Text style={styles.planPrice}>49.000đ</Text>
+              <Text style={styles.planPrice}>
+                {weeklyPackage?.product.priceString ?? "49.000đ"}
+              </Text>
               <Text style={styles.planUnit}>mỗi tuần</Text>
               <Text style={styles.planFoot}>Không ràng buộc</Text>
             </Pressable>
@@ -205,7 +217,9 @@ export function PaywallModal({
                   )}
                 </View>
               </View>
-              <Text style={styles.planPrice}>299.000đ</Text>
+              <Text style={styles.planPrice}>
+                {yearlyPackage?.product.priceString ?? "299.000đ"}
+              </Text>
               <Text style={styles.planUnit}>mỗi năm</Text>
               <Text style={styles.planFoot}>≈ 5.750đ / tuần</Text>
             </Pressable>
@@ -225,8 +239,16 @@ export function PaywallModal({
           )}
         </ScrollView>
 
-        <Pressable style={styles.ctaBtn} onPress={handleUnlock}>
-          <Text style={styles.ctaText}>Tiếp tục</Text>
+        <Pressable
+          style={[styles.ctaBtn, isPurchasing && { opacity: 0.7 }]}
+          onPress={handleUnlock}
+          disabled={isPurchasing}
+        >
+          {isPurchasing ? (
+            <ActivityIndicator color="#FFFFFF" />
+          ) : (
+            <Text style={styles.ctaText}>Tiếp tục</Text>
+          )}
         </Pressable>
 
         <Text style={styles.downloadsText}>500.000+ lượt tải</Text>
