@@ -150,11 +150,15 @@ export function SubscriptionProvider({ children }: { children: React.ReactNode }
         let targetPkg = plan === 'weekly' ? weeklyPackage : yearlyPackage;
 
         if (!targetPkg) {
-          const offerings = await Purchases.getOfferings();
-          const { weekly, yearly } = extractPackages(offerings);
-          setWeeklyPackage(weekly);
-          setYearlyPackage(yearly);
-          targetPkg = plan === 'weekly' ? weekly : yearly;
+          try {
+            const offerings = await Purchases.getOfferings();
+            const { weekly, yearly } = extractPackages(offerings);
+            setWeeklyPackage(weekly);
+            setYearlyPackage(yearly);
+            targetPkg = plan === 'weekly' ? weekly : yearly;
+          } catch (offeringsErr) {
+            console.warn('RevenueCat getOfferings failed:', offeringsErr);
+          }
         }
 
         if (!targetPkg) {

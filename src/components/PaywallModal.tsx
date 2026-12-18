@@ -107,6 +107,20 @@ export function PaywallModal({
           },
         ]}
       >
+        {showClose && (
+          <Animated.View
+            entering={FadeIn.duration(300)}
+            style={[styles.closeWrap, { top: Math.max(insets.top, 16) }]}
+          >
+            <Pressable
+              onPress={onClose}
+              style={styles.closeBtn}
+              hitSlop={12}
+            >
+              <Ionicons name="close" size={20} color="#FFFFFF" />
+            </Pressable>
+          </Animated.View>
+        )}
         <ScrollView
           showsVerticalScrollIndicator={false}
           contentContainerStyle={{ paddingBottom: 16 }}
@@ -131,17 +145,6 @@ export function PaywallModal({
               <View style={styles.badge}>
                 <Text style={styles.badgeText}>SAU</Text>
               </View>
-              {showClose && (
-                <Animated.View entering={FadeIn.duration(300)}>
-                  <Pressable
-                    onPress={onClose}
-                    style={styles.closeBtn}
-                    hitSlop={12}
-                  >
-                    <Ionicons name="close" size={20} color="#FFFFFF" />
-                  </Pressable>
-                </Animated.View>
-              )}
             </View>
           </View>
 
@@ -251,8 +254,7 @@ export function PaywallModal({
           )}
         </Pressable>
 
-        <Text style={styles.downloadsText}>500.000+ lượt tải</Text>
-        <View style={styles.legalRow}>
+        <View style={[styles.legalRow, { marginTop: 12 }]}>
           {showClose && (
             <>
               <Pressable onPress={onClose}>
@@ -320,13 +322,15 @@ const styles = StyleSheet.create({
     fontWeight: "700",
     color: "#FFFFFF",
   },
-  closeBtn: {
+  closeWrap: {
     position: "absolute",
-    top: 8,
-    right: 8,
-    width: 28,
-    height: 28,
-    borderRadius: 14,
+    right: 30,
+    zIndex: 20,
+  },
+  closeBtn: {
+    width: 30,
+    height: 30,
+    borderRadius: 15,
     backgroundColor: "rgba(0,0,0,0.45)",
     alignItems: "center",
     justifyContent: "center",

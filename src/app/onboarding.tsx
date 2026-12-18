@@ -3,6 +3,7 @@ import {
   ActivityIndicator,
   Dimensions,
   Image,
+  Platform,
   Pressable,
   ScrollView,
   StyleSheet,
@@ -552,11 +553,25 @@ export default function OnboardingScreen() {
           },
         ]}
       >
+        {showPaywallClose && (
+          <Animated.View
+            entering={FadeIn.duration(300)}
+            style={[styles.paywallCloseWrap, { top: insets.top + 10 }]}
+          >
+            <Pressable
+              onPress={finishOnboarding}
+              style={styles.paywallCloseBtn}
+              hitSlop={12}
+            >
+              <Ionicons name="close" size={20} color="#FFFFFF" />
+            </Pressable>
+          </Animated.View>
+        )}
         <ScrollView
           showsVerticalScrollIndicator={false}
           contentContainerStyle={{ paddingBottom: 16 }}
         >
-          {/* Side-by-side Before / After with close X */}
+          {/* Side-by-side Before / After */}
           <View style={styles.paywallTopPair}>
             <View style={styles.paywallImgCard}>
               <Image
@@ -577,17 +592,6 @@ export default function OnboardingScreen() {
               <View style={styles.paywallBadge}>
                 <Text style={styles.paywallBadgeText}>SAU</Text>
               </View>
-              {showPaywallClose && (
-                <Animated.View entering={FadeIn.duration(300)}>
-                  <Pressable
-                    onPress={finishOnboarding}
-                    style={styles.paywallCloseBtn}
-                    hitSlop={12}
-                  >
-                    <Ionicons name="close" size={20} color="#FFFFFF" />
-                  </Pressable>
-                </Animated.View>
-              )}
             </View>
           </View>
 
@@ -705,8 +709,7 @@ export default function OnboardingScreen() {
           )}
         </Pressable>
 
-        <Text style={styles.downloadsText}>500.000+ lượt tải</Text>
-        <View style={styles.legalRow}>
+        <View style={[styles.legalRow, { marginTop: 12 }]}>
           {showPaywallClose && (
             <>
               <Pressable onPress={finishOnboarding}>
@@ -1671,11 +1674,13 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
   },
   splashLogo: {
-    fontSize: 28,
+    fontFamily: Platform.OS === "ios" ? "Georgia" : "serif",
+    fontStyle: "italic",
+    fontSize: 34,
     fontWeight: "600",
     color: "#FFFFFF",
     textAlign: "center",
-    letterSpacing: 0.4,
+    letterSpacing: 1,
   },
   splashStage: {
     flex: 1,
@@ -2429,14 +2434,16 @@ const styles = StyleSheet.create({
     fontWeight: "700",
     color: "#FFFFFF",
   },
-  paywallCloseBtn: {
+  paywallCloseWrap: {
     position: "absolute",
-    top: 8,
-    right: 8,
-    width: 28,
-    height: 28,
-    borderRadius: 14,
-    backgroundColor: "rgba(0,0,0,0.4)",
+    right: PAD + 8,
+    zIndex: 20,
+  },
+  paywallCloseBtn: {
+    width: 30,
+    height: 30,
+    borderRadius: 15,
+    backgroundColor: "rgba(0,0,0,0.45)",
     alignItems: "center",
     justifyContent: "center",
   },
