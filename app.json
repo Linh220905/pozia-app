@@ -10,9 +10,9 @@
     "backgroundColor": "#0B0B0B",
     "ios": {
       "bundleIdentifier": "com.pozia.pozia",
-      "icon": "./assets/expo.icon",
       "supportsTablet": false,
       "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
         "NSCameraUsageDescription": "Pozia uses your camera to display live posing overlays while you frame your shot. Everything stays 100% on your device.",
         "NSPhotoLibraryUsageDescription": "Pozia accesses your photo library so you can import custom pose overlays and save captured photos.",
         "NSPhotoLibraryAddUsageDescription": "Pozia saves your captured photos directly to your device photo library."
