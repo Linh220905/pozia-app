@@ -17,22 +17,36 @@ import { PoziaLogo } from '@/components/PoziaLogo';
 import { COLORS, RADIUS, SPACING, TYPOGRAPHY } from '@/constants/design';
 import { useAppState } from '@/context/AppStateContext';
 import { useSubscription } from '@/context/SubscriptionContext';
-import { POSES } from '@/data/poses';
+import { getPoses } from '@/data/poses';
+import { setLanguage, tr, useLanguage, type Language } from '@/i18n';
+
+const LANGUAGE_OPTIONS: { value: Language; label: string; name: string }[] = [
+  { value: 'vi', label: 'VI', name: 'Tiếng Việt' },
+  { value: 'en', label: 'EN', name: 'English' },
+];
 
 export default function ProfileScreen() {
   const { isPro } = useSubscription();
   const { bookmarkedIds, boards, clearAllData } = useAppState();
   const [paywallVisible, setPaywallVisible] = useState(false);
   const [legalDoc, setLegalDoc] = useState<LegalDocType | null>(null);
+  const language = useLanguage();
+
+  const handleLanguageChange = (next: Language) => {
+    if (next === language) return;
+    setLanguage(next);
+    // The app remounts in the new language; come back to this tab.
+    requestAnimationFrame(() => router.navigate('/profile'));
+  };
 
   const handleDeleteData = () => {
     Alert.alert(
-      'Xóa toàn bộ dữ liệu?',
-      'Thao tác này sẽ xóa toàn bộ Bảng lưu, dáng đã thích và tùy chọn cá nhân trên thiết bị này.',
+      tr('Xóa toàn bộ dữ liệu?', 'Delete all data?'),
+      tr('Thao tác này sẽ xóa toàn bộ Bảng lưu, dáng đã thích và tùy chọn cá nhân trên thiết bị này.', 'This will delete all boards, liked poses and preferences on this device.'),
       [
-        { text: 'Hủy', style: 'cancel' },
+        { text: tr('Hủy', 'Cancel'), style: 'cancel' },
         {
-          text: 'Xóa dữ liệu',
+          text: tr('Xóa dữ liệu', 'Delete data'),
           style: 'destructive',
           onPress: async () => {
             await clearAllData();
@@ -52,7 +66,7 @@ export default function ProfileScreen() {
         <View style={styles.header}>
           <PoziaLogo size={42} />
           <View>
-            <Text style={styles.title}>Hồ sơ Pozia</Text>
+            <Text style={styles.title}>{tr('Hồ sơ Pozia', 'Pozia Profile')}</Text>
           </View>
         </View>
 
@@ -60,21 +74,21 @@ export default function ProfileScreen() {
         <View style={styles.statsRow}>
           <View style={styles.statCard}>
             <Text style={styles.statNum}>{bookmarkedIds.length}</Text>
-            <Text style={styles.statLabel}>Đã thích</Text>
+            <Text style={styles.statLabel}>{tr('Đã thích', 'Liked')}</Text>
           </View>
           <View style={styles.statCard}>
             <Text style={styles.statNum}>{boards.length}</Text>
-            <Text style={styles.statLabel}>Bảng lưu</Text>
+            <Text style={styles.statLabel}>{tr('Bảng lưu', 'Boards')}</Text>
           </View>
           <View style={styles.statCard}>
-            <Text style={styles.statNum}>{isPro ? POSES.length : 10}</Text>
-            <Text style={styles.statLabel}>Đã mở</Text>
+            <Text style={styles.statNum}>{isPro ? getPoses().length : 10}</Text>
+            <Text style={styles.statLabel}>{tr('Đã mở', 'Unlocked')}</Text>
           </View>
         </View>
 
         {/* Membership Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionLabel}>THÀNH VIÊN</Text>
+          <Text style={styles.sectionLabel}>{tr("THÀNH VIÊN", "MEMBERSHIP")}</Text>
           <View style={styles.group}>
             <Pressable
               onPress={() => setPaywallVisible(true)}
@@ -83,7 +97,7 @@ export default function ProfileScreen() {
               <View style={styles.rowLeft}>
                 <Ionicons name="sparkles-outline" size={20} color={COLORS.rose} />
                 <Text style={styles.rowTitle}>
-                  {isPro ? 'Pozia Pro đang kích hoạt' : 'Nâng cấp Pozia Pro'}
+                  {isPro ? tr('Pozia Pro đang kích hoạt', 'Pozia Pro active') : tr('Nâng cấp Pozia Pro', 'Upgrade to Pozia Pro')}
                 </Text>
               </View>
               <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
@@ -91,9 +105,42 @@ export default function ProfileScreen() {
           </View>
         </View>
 
+        {/* Language Section */}
+        <View style={styles.section}>
+          <Text style={styles.sectionLabel}>{tr('NGÔN NGỮ', 'LANGUAGE')}</Text>
+          <View style={styles.group}>
+            <View style={styles.row}>
+              <View style={styles.rowLeft}>
+                <Ionicons name="language-outline" size={20} color={COLORS.textPrimary} />
+                <Text style={styles.rowTitle}>{tr('Ngôn ngữ', 'Language')}</Text>
+              </View>
+              <View style={styles.langSegment}>
+                {LANGUAGE_OPTIONS.map((option) => {
+                  const isActive = option.value === language;
+                  return (
+                    <Pressable
+                      key={option.value}
+                      onPress={() => handleLanguageChange(option.value)}
+                      accessibilityRole="button"
+                      accessibilityLabel={option.name}
+                      accessibilityState={{ selected: isActive }}
+                      hitSlop={6}
+                      style={[styles.langOption, isActive && styles.langOptionActive]}
+                    >
+                      <Text style={[styles.langText, isActive && styles.langTextActive]}>
+                        {option.label}
+                      </Text>
+                    </Pressable>
+                  );
+                })}
+              </View>
+            </View>
+          </View>
+        </View>
+
         {/* Legal & Data Section (App Store Requirement) */}
         <View style={styles.section}>
-          <Text style={styles.sectionLabel}>PHÁP LÝ & DỮ LIỆU</Text>
+          <Text style={styles.sectionLabel}>{tr("PHÁP LÝ & DỮ LIỆU", "LEGAL & DATA")}</Text>
           <View style={styles.group}>
             <Pressable
               onPress={() => setLegalDoc('terms')}
@@ -101,7 +148,7 @@ export default function ProfileScreen() {
             >
               <View style={styles.rowLeft}>
                 <Ionicons name="document-text-outline" size={20} color={COLORS.textPrimary} />
-                <Text style={styles.rowTitle}>Điều khoản sử dụng</Text>
+                <Text style={styles.rowTitle}>{tr('Điều khoản sử dụng', 'Terms of Use')}</Text>
               </View>
               <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
             </Pressable>
@@ -114,7 +161,7 @@ export default function ProfileScreen() {
             >
               <View style={styles.rowLeft}>
                 <Ionicons name="shield-checkmark-outline" size={20} color={COLORS.textPrimary} />
-                <Text style={styles.rowTitle}>Chính sách bảo mật</Text>
+                <Text style={styles.rowTitle}>{tr('Chính sách bảo mật', 'Privacy Policy')}</Text>
               </View>
               <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
             </Pressable>
@@ -128,7 +175,7 @@ export default function ProfileScreen() {
               <View style={styles.rowLeft}>
                 <Ionicons name="trash-outline" size={20} color={COLORS.danger} />
                 <Text style={[styles.rowTitle, { color: COLORS.danger }]}>
-                  Xóa dữ liệu & đặt lại tài khoản
+                  {tr('Xóa dữ liệu & đặt lại tài khoản', 'Delete data & reset')}
                 </Text>
               </View>
               <Ionicons name="chevron-forward" size={18} color={COLORS.textMuted} />
@@ -193,4 +240,15 @@ const styles = StyleSheet.create({
   rowTitle: { ...TYPOGRAPHY.body, fontWeight: '500', color: COLORS.textPrimary },
   divider: { height: 1, backgroundColor: COLORS.border, marginLeft: 46 },
   notice: { ...TYPOGRAPHY.caption, color: COLORS.rose, textAlign: 'center' },
+  langSegment: {
+    flexDirection: 'row',
+    backgroundColor: COLORS.border,
+    borderRadius: 999,
+    padding: 3,
+    gap: 2,
+  },
+  langOption: { paddingHorizontal: 14, paddingVertical: 6, borderRadius: 999 },
+  langOptionActive: { backgroundColor: COLORS.textPrimary },
+  langText: { ...TYPOGRAPHY.caption, fontWeight: '600', color: COLORS.textSecondary },
+  langTextActive: { color: COLORS.surfaceElevated },
 });

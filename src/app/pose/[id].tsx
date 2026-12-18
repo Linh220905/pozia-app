@@ -18,15 +18,16 @@ import { Ionicons } from "@expo/vector-icons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { COLORS, RADIUS, SPACING, TYPOGRAPHY } from "@/constants/design";
-import { POSES } from "@/data/poses";
+import { getPoses } from "@/data/poses";
 import { useAppState } from "@/context/AppStateContext";
+import { tr } from '@/i18n';
 
 type PreviewTab = "preview" | "mannequin" | "outline";
 
-const PREVIEW_TABS: { key: PreviewTab; label: string }[] = [
-  { key: "preview", label: "Xem trước" },
-  { key: "mannequin", label: "Ma-nơ-canh" },
-  { key: "outline", label: "Viền nét" },
+const getPreviewTabs = (): { key: PreviewTab; label: string }[] => [
+  { key: "preview", label: tr("Xem trước", "Preview") },
+  { key: "mannequin", label: tr("Ma-nơ-canh", "Mannequin") },
+  { key: "outline", label: tr("Viền nét", "Outline") },
 ];
 
 const DEFAULT_TIPS: string[] = [
@@ -59,7 +60,7 @@ export default function PoseDetailScreen() {
   const [isBoardModalVisible, setIsBoardModalVisible] = useState(false);
   const [quickBoardName, setQuickBoardName] = useState("");
 
-  const pose = useMemo(() => POSES.find((p) => p.id === id), [id]);
+  const pose = useMemo(() => getPoses().find((p) => p.id === id), [id]);
 
   if (!pose) {
     return (
@@ -182,7 +183,7 @@ export default function PoseDetailScreen() {
       >
         {/* 3-Tab Switcher */}
         <View style={styles.tabSwitcher}>
-          {PREVIEW_TABS.map((tab) => {
+          {getPreviewTabs().map((tab) => {
             const active = activeTab === tab.key;
             return (
               <Pressable
@@ -257,7 +258,7 @@ export default function PoseDetailScreen() {
           ]}
         >
           <Ionicons name="camera-outline" size={20} color={COLORS.bg} />
-          <Text style={styles.ctaButtonText}>Mở Camera Studio</Text>
+          <Text style={styles.ctaButtonText}>{tr("Mở Camera Studio", "Open Camera Studio")}</Text>
         </Pressable>
       </View>
 
@@ -317,7 +318,7 @@ export default function PoseDetailScreen() {
                   !quickBoardName.trim() && styles.quickCreateBtnDisabled,
                 ]}
               >
-                <Text style={styles.quickCreateBtnText}>Tạo</Text>
+                <Text style={styles.quickCreateBtnText}>{tr("Tạo", "Create")}</Text>
               </Pressable>
             </View>
 

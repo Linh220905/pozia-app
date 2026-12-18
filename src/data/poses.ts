@@ -1,5 +1,7 @@
 import { TEMP_BORROWED_POSES } from './tempBorrowedPoses';
 import type { ImageSourcePropType } from 'react-native';
+import { getLanguage } from '@/i18n';
+import { POSE_TIPS_EN, POSE_TITLES_EN } from './poseTranslationsEn';
 
 export type PoseGender = 'women' | 'men';
 
@@ -2622,4 +2624,20 @@ const OWN_POSES: PoseItem[] = [
 ];
 
 // Toggle/remove TEMP_BORROWED_POSES before production release
-export const POSES: PoseItem[] = [...OWN_POSES, ...TEMP_BORROWED_POSES];
+const ALL_POSES: PoseItem[] = [...OWN_POSES, ...TEMP_BORROWED_POSES];
+
+function toEnglish(pose: PoseItem): PoseItem {
+  const [a, b, c] = pose.tips;
+  return {
+    ...pose,
+    title: POSE_TITLES_EN[pose.title] ?? pose.title,
+    tips: [POSE_TIPS_EN[a] ?? a, POSE_TIPS_EN[b] ?? b, POSE_TIPS_EN[c] ?? c],
+  };
+}
+
+const ENGLISH_POSES: PoseItem[] = ALL_POSES.map(toEnglish);
+
+/** Pose list in the current app language. Call it during render. */
+export function getPoses(): PoseItem[] {
+  return getLanguage() === 'vi' ? ALL_POSES : ENGLISH_POSES;
+}

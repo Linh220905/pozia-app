@@ -19,8 +19,9 @@ import { Ionicons } from "@expo/vector-icons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { COLORS, RADIUS, SPACING, TYPOGRAPHY } from "@/constants/design";
-import { POSES, type PoseItem } from "@/data/poses";
+import { getPoses, type PoseItem } from "@/data/poses";
 import { useAppState, type PoseBoard } from "@/context/AppStateContext";
+import { tr } from '@/i18n';
 
 function resolveImageSource(
   img: string | ImageSourcePropType | undefined
@@ -39,7 +40,7 @@ export default function BoardsScreen() {
 
   const poseMap = useMemo(() => {
     const map = new Map<string, PoseItem>();
-    for (const pose of POSES) {
+    for (const pose of getPoses()) {
       map.set(pose.id, pose);
     }
     return map;
@@ -133,7 +134,7 @@ export default function BoardsScreen() {
       {/* Header */}
       <View style={styles.header}>
         <View>
-          <Text style={styles.title}>Bảng lưu</Text>
+          <Text style={styles.title}>{tr('Bảng lưu', 'Boards')}</Text>
           <Text style={styles.subtitle}>
             Curate moodboards for your next shoot
           </Text>
@@ -181,7 +182,7 @@ export default function BoardsScreen() {
               <Ionicons name="heart" size={11} color={COLORS.rose} />
               <Text style={styles.pinnedBadgeText}>PINNED</Text>
             </View>
-            <Text style={styles.favoritesTitle}>Ảnh đã thích</Text>
+            <Text style={styles.favoritesTitle}>{tr('Ảnh đã thích', 'Liked poses')}</Text>
             <Text style={styles.favoritesCount}>
               {favoritePoses.length}{" "}
               {favoritePoses.length === 1 ? "pose" : "poses"}
@@ -197,7 +198,7 @@ export default function BoardsScreen() {
 
         {/* Custom Boards Section */}
         <View style={styles.sectionHeader}>
-          <Text style={styles.sectionTitle}>Bảng của bạn</Text>
+          <Text style={styles.sectionTitle}>{tr('Bảng của bạn', 'Your boards')}</Text>
           <Text style={styles.sectionCount}>{boards.length}</Text>
         </View>
 

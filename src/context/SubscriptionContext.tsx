@@ -6,6 +6,7 @@ import Purchases, {
   PACKAGE_TYPE,
   type PurchasesPackage,
 } from 'react-native-purchases';
+import { tr } from '@/i18n';
 
 const PRO_STORAGE_KEY = '@pozia/is_pro';
 const ENTITLEMENT_ID = 'pozia_pro';
@@ -141,7 +142,7 @@ export function SubscriptionProvider({ children }: { children: React.ReactNode }
       if (Platform.OS !== 'ios' || !isConfigured) {
         return {
           success: false,
-          error: 'Thanh toán chỉ khả dụng trên bản build iOS (TestFlight / App Store).',
+          error: tr('Thanh toán chỉ khả dụng trên bản build iOS (TestFlight / App Store).', 'Purchases are only available in the iOS build (TestFlight / App Store).'),
         };
       }
 
@@ -164,7 +165,7 @@ export function SubscriptionProvider({ children }: { children: React.ReactNode }
         if (!targetPkg) {
           return {
             success: false,
-            error: 'Chưa tải được gói đăng ký từ App Store. Vui lòng thử lại sau.',
+            error: tr('Chưa tải được gói đăng ký từ App Store. Vui lòng thử lại sau.', 'Could not load subscriptions from the App Store. Please try again later.'),
           };
         }
 
@@ -179,7 +180,7 @@ export function SubscriptionProvider({ children }: { children: React.ReactNode }
         }
         return {
           success: false,
-          error: purchaseError?.message ?? 'Không thể hoàn tất thanh toán. Vui lòng thử lại.',
+          error: purchaseError?.message ?? tr('Không thể hoàn tất thanh toán. Vui lòng thử lại.', 'Could not complete the purchase. Please try again.'),
         };
       } finally {
         setIsPurchasing(false);

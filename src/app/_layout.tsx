@@ -1,30 +1,39 @@
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { StyleSheet } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { COLORS } from '@/constants/design';
 import { AppStateProvider, useAppState } from '@/context/AppStateContext';
 import { SubscriptionProvider, useSubscription } from '@/context/SubscriptionContext';
+import { loadSavedLanguage, useLanguage } from '@/i18n';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
 function RootNavigator() {
   const { isLoading: appLoading } = useAppState();
   const { isLoading: subLoading } = useSubscription();
+  const language = useLanguage();
+  const [languageLoaded, setLanguageLoaded] = useState(false);
 
   useEffect(() => {
-    if (!appLoading && !subLoading) {
+    loadSavedLanguage().finally(() => setLanguageLoaded(true));
+  }, []);
+
+  useEffect(() => {
+    if (!appLoading && !subLoading && languageLoaded) {
       SplashScreen.hideAsync().catch(() => {});
     }
-  }, [appLoading, subLoading]);
+  }, [appLoading, subLoading, languageLoaded]);
 
   return (
     <>
       <StatusBar style="dark" />
+      {/* Remount on language change so every screen re-renders its text */}
       <Stack
+        key={language}
         screenOptions={{
           headerShown: false,
           contentStyle: { backgroundColor: COLORS.bg },

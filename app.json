@@ -65,7 +65,8 @@
         {
           "photosPermission": "Pozia lets you pick a reference photo from your library to use as a custom posing overlay."
         }
-      ]
+      ],
+      "expo-localization"
     ],
     "experiments": {
       "typedRoutes": true,

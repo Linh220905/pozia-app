@@ -14,6 +14,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 type TabBarProps = Parameters<NonNullable<React.ComponentProps<typeof Tabs>["tabBar"]>>[0];
 
 import { COLORS, RADIUS, SPACING, TYPOGRAPHY } from "@/constants/design";
+import { tr } from '@/i18n';
 
 type TabRouteName = "index" | "boards" | "studio" | "profile";
 
@@ -23,14 +24,14 @@ interface TabMeta {
   activeIcon: keyof typeof Ionicons.glyphMap;
 }
 
-const TAB_META: Record<TabRouteName, TabMeta> = {
+const getTabMeta = (): Record<TabRouteName, TabMeta> => ({
   index: {
-    label: "Dáng chụp",
+    label: tr("Dáng chụp", "Poses"),
     icon: "sparkles-outline",
     activeIcon: "sparkles",
   },
   boards: {
-    label: "Bảng lưu",
+    label: tr("Bảng lưu", "Boards"),
     icon: "grid-outline",
     activeIcon: "grid",
   },
@@ -40,11 +41,11 @@ const TAB_META: Record<TabRouteName, TabMeta> = {
     activeIcon: "color-wand",
   },
   profile: {
-    label: "Hồ sơ",
+    label: tr("Hồ sơ", "Profile"),
     icon: "person-outline",
     activeIcon: "person",
   },
-};
+});
 
 function FloatingTabBar({ state, emitter, navigateToTab }: TabBarProps) {
   const router = useRouter();
@@ -58,7 +59,7 @@ function FloatingTabBar({ state, emitter, navigateToTab }: TabBarProps) {
     index: number
   ) => {
     const isFocused = state.index === index;
-    const meta = TAB_META[route.name as TabRouteName] ?? {
+    const meta = getTabMeta()[route.name as TabRouteName] ?? {
       label: route.name,
       icon: "ellipse-outline" as const,
       activeIcon: "ellipse" as const,

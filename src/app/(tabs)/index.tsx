@@ -15,7 +15,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { COLORS, RADIUS, SPACING, TYPOGRAPHY } from "@/constants/design";
 import {
-  POSES,
+  getPoses,
   POSE_CATEGORIES,
   type PoseCategory,
   type PoseGender,
@@ -25,28 +25,29 @@ import { useAppState } from "@/context/AppStateContext";
 import { useSubscription } from "@/context/SubscriptionContext";
 import { PoziaLogo } from "@/components/PoziaLogo";
 import { PaywallModal } from "@/components/PaywallModal";
+import { tr } from '@/i18n';
 
 type GenderFilter = "All" | PoseGender;
 type CategoryFilter = "All" | PoseCategory | "Saved";
 
-const CATEGORY_LABELS: Record<CategoryFilter, string> = {
-  All: "Tất cả",
+const getCategoryLabels = (): Record<CategoryFilter, string> => ({
+  All: tr("Tất cả", "All"),
   Selfie: "Selfie",
   Gym: "Gym",
-  Cafe: "Quán Cafe",
-  Sitting: "Ngồi",
-  Together: "Bạn thân",
-  Street: "Đường phố",
-  Travel: "Du lịch",
-  Mirror: "Gương",
-  Couple: "Cặp đôi",
-  Saved: "Đã thích",
-};
+  Cafe: tr("Quán Cafe", "Cafe"),
+  Sitting: tr("Ngồi", "Sitting"),
+  Together: tr("Bạn thân", "Friends"),
+  Street: tr("Đường phố", "Street"),
+  Travel: tr("Du lịch", "Travel"),
+  Mirror: tr("Gương", "Mirror"),
+  Couple: tr("Cặp đôi", "Couple"),
+  Saved: tr("Đã thích", "Liked"),
+});
 
-const GENDER_OPTIONS: { value: GenderFilter; label: string }[] = [
-  { value: "All", label: "Tất cả" },
-  { value: "women", label: "Nữ" },
-  { value: "men", label: "Nam" },
+const getGenderOptions = (): { value: GenderFilter; label: string }[] => [
+  { value: "All", label: tr("Tất cả", "All") },
+  { value: "women", label: tr("Nữ", "Women") },
+  { value: "men", label: tr("Nam", "Men") },
 ];
 
 const DEFAULT_CATEGORIES: CategoryFilter[] = [
@@ -113,7 +114,7 @@ export default function PoseLibraryScreen() {
   const filteredPoses = useMemo<PoseItem[]>(() => {
     const normalizedQuery = searchQuery.trim().toLowerCase();
 
-    const matched = POSES.filter((pose) => {
+    const matched = getPoses().filter((pose) => {
       if (genderFilter !== "All" && pose.gender !== genderFilter) {
         return false;
       }
@@ -259,7 +260,7 @@ export default function PoseLibraryScreen() {
 
         <View style={styles.topRightRow}>
           <View style={styles.genderToggle}>
-            {GENDER_OPTIONS.map((option) => {
+            {getGenderOptions().map((option) => {
               const active = genderFilter === option.value;
               return (
                 <Pressable
@@ -307,7 +308,7 @@ export default function PoseLibraryScreen() {
         <TextInput
           value={searchQuery}
           onChangeText={setSearchQuery}
-          placeholder="Tìm dáng chụp..."
+          placeholder={tr("Tìm dáng chụp...", "Search poses...")}
           placeholderTextColor={COLORS.textMuted}
           style={styles.searchInput}
           returnKeyType="search"
@@ -352,7 +353,7 @@ export default function PoseLibraryScreen() {
                     active && styles.categoryPillTextActive,
                   ]}
                 >
-                  {CATEGORY_LABELS[category] ?? category}
+                  {getCategoryLabels()[category] ?? category}
                 </Text>
               </Pressable>
             );
@@ -375,7 +376,7 @@ export default function PoseLibraryScreen() {
               size={32}
               color={COLORS.textMuted}
             />
-            <Text style={styles.emptyTitle}>Chưa có dáng phù hợp</Text>
+            <Text style={styles.emptyTitle}>{tr("Chưa có dáng phù hợp", "No matching poses")}</Text>
             <Text style={styles.emptySubtitle}>
               Try another category or clear your search filter.
             </Text>

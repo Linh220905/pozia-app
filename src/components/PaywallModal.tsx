@@ -15,6 +15,7 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import Animated, { FadeIn } from "react-native-reanimated";
 import { LegalModal, type LegalDocType } from "@/components/LegalModal";
 import { type PlanId, useSubscription } from "@/context/SubscriptionContext";
+import { tr } from '@/i18n';
 
 const PAYWALL_BEFORE = require("../../assets/onboarding/paywall_before.webp");
 const PAYWALL_AFTER = require("../../assets/onboarding/paywall_after.webp");
@@ -83,7 +84,7 @@ export function PaywallModal({
       onUnlocked?.();
       onClose();
     } else {
-      setStatusMessage("Không tìm thấy gói Pro đang hoạt động trên máy này.");
+      setStatusMessage(tr("Không tìm thấy gói Pro đang hoạt động trên máy này.", "No active Pro subscription found for this Apple ID."));
     }
   };
 
@@ -131,7 +132,7 @@ export function PaywallModal({
                 resizeMode="cover"
               />
               <View style={styles.badge}>
-                <Text style={styles.badgeText}>TRƯỚC</Text>
+                <Text style={styles.badgeText}>{tr("TRƯỚC", "BEFORE")}</Text>
               </View>
             </View>
             <View style={styles.imgCard}>
@@ -141,22 +142,22 @@ export function PaywallModal({
                 resizeMode="cover"
               />
               <View style={styles.badge}>
-                <Text style={styles.badgeText}>SAU</Text>
+                <Text style={styles.badgeText}>{tr("SAU", "AFTER")}</Text>
               </View>
             </View>
           </View>
 
           <Text style={styles.headline}>
-            Không phải do bạn.{"\n"}Là do{" "}
-            <Text style={styles.accent}>dáng chụp.</Text>
+            {tr("Không phải do bạn.\nLà do ", "It's not you.\nIt's the ")}
+            <Text style={styles.accent}>{tr("dáng chụp.", "pose.")}</Text>
           </Text>
 
           <View style={styles.benefits}>
             {[
-              "Dáng ma-nơ-canh hiện trực tiếp trên camera",
-              "Đủ dáng cho mọi khung cảnh & dịp đặc biệt",
-              "Bộ lọc màu xu hướng như G7X, Golden Hour",
-              "Đèn Ring Light & tải ảnh mẫu tùy chỉnh",
+              tr("Dáng ma-nơ-canh hiện trực tiếp trên camera", "Mannequin poses right on your live camera"),
+              tr("Đủ dáng cho mọi khung cảnh & dịp đặc biệt", "Poses for every scene & special occasion"),
+              tr("Bộ lọc màu xu hướng như G7X, Golden Hour", "Trendy color looks like G7X, Golden Hour"),
+              tr("Đèn Ring Light & tải ảnh mẫu tùy chỉnh", "Ring light & custom reference overlays"),
             ].map((item) => (
               <View key={item} style={styles.benefitRow}>
                 <View style={styles.wineDot}>
@@ -176,7 +177,7 @@ export function PaywallModal({
               ]}
             >
               <View style={styles.planHeadRow}>
-                <Text style={styles.planTitle}>Hàng tuần</Text>
+                <Text style={styles.planTitle}>{tr("Hàng tuần", "Weekly")}</Text>
                 <View
                   style={[
                     styles.radio,
@@ -191,8 +192,8 @@ export function PaywallModal({
               <Text style={styles.planPrice}>
                 {weeklyPackage?.product.priceString ?? "49.000đ"}
               </Text>
-              <Text style={styles.planUnit}>mỗi tuần</Text>
-              <Text style={styles.planFoot}>Không ràng buộc</Text>
+              <Text style={styles.planUnit}>{tr("mỗi tuần", "per week")}</Text>
+              <Text style={styles.planFoot}>{tr("Không ràng buộc", "No commitment")}</Text>
             </Pressable>
 
             <Pressable
@@ -206,7 +207,7 @@ export function PaywallModal({
                 <Text style={styles.saveTagText}>-85%</Text>
               </View>
               <View style={styles.planHeadRow}>
-                <Text style={styles.planTitle}>Hàng năm</Text>
+                <Text style={styles.planTitle}>{tr("Hàng năm", "Yearly")}</Text>
                 <View
                   style={[
                     styles.radio,
@@ -221,8 +222,12 @@ export function PaywallModal({
               <Text style={styles.planPrice}>
                 {yearlyPackage?.product.priceString ?? "299.000đ"}
               </Text>
-              <Text style={styles.planUnit}>mỗi năm</Text>
-              <Text style={styles.planFoot}>≈ 5.750đ / tuần</Text>
+              <Text style={styles.planUnit}>{tr("mỗi năm", "per year")}</Text>
+              <Text style={styles.planFoot}>
+                {yearlyPackage?.product.pricePerWeekString
+                  ? `≈ ${yearlyPackage.product.pricePerWeekString} / ${tr("tuần", "week")}`
+                  : tr("≈ 5.750đ / tuần", "Best value")}
+              </Text>
             </Pressable>
           </View>
 
@@ -232,7 +237,7 @@ export function PaywallModal({
               size={14}
               color={OB.muted}
             />
-            <Text style={styles.cancelText}>Hủy bất cứ lúc nào</Text>
+            <Text style={styles.cancelText}>{tr("Hủy bất cứ lúc nào", "Cancel anytime")}</Text>
           </View>
 
           {statusMessage && (
@@ -248,7 +253,7 @@ export function PaywallModal({
           {isPurchasing ? (
             <ActivityIndicator color="#FFFFFF" />
           ) : (
-            <Text style={styles.ctaText}>Tiếp tục</Text>
+            <Text style={styles.ctaText}>{tr("Tiếp tục", "Continue")}</Text>
           )}
         </Pressable>
 
@@ -256,21 +261,21 @@ export function PaywallModal({
           {showClose && (
             <>
               <Pressable onPress={onClose}>
-                <Text style={styles.legalLink}>Tiếp tục miễn phí</Text>
+                <Text style={styles.legalLink}>{tr("Tiếp tục miễn phí", "Continue for free")}</Text>
               </Pressable>
               <Text style={styles.legalDot}>•</Text>
             </>
           )}
           <Pressable onPress={handleRestore}>
-            <Text style={styles.legalLink}>Khôi phục</Text>
+            <Text style={styles.legalLink}>{tr("Khôi phục", "Restore")}</Text>
           </Pressable>
           <Text style={styles.legalDot}>•</Text>
           <Pressable onPress={() => setLegalDoc("terms")}>
-            <Text style={styles.legalLink}>Điều khoản</Text>
+            <Text style={styles.legalLink}>{tr("Điều khoản", "Terms")}</Text>
           </Pressable>
           <Text style={styles.legalDot}>•</Text>
           <Pressable onPress={() => setLegalDoc("privacy")}>
-            <Text style={styles.legalLink}>Bảo mật</Text>
+            <Text style={styles.legalLink}>{tr("Bảo mật", "Privacy")}</Text>
           </Pressable>
         </View>
       </View>

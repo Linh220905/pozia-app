@@ -16,23 +16,24 @@ import {
   type LookPreset,
   type RingLightColor,
 } from '@/context/AppStateContext';
+import { tr } from '@/i18n';
 
-const RING_OPTIONS: { id: RingLightColor; label: string; swatch: string }[] = [
-  { id: 'off', label: 'Tắt', swatch: '#E5E5EA' },
-  { id: 'white', label: 'Trắng', swatch: '#FFFFFF' },
-  { id: 'pink', label: 'Hồng phấn', swatch: '#F4A5B8' },
-  { id: 'sunset', label: 'Hoàng hôn', swatch: '#FF9F68' },
-  { id: 'ice', label: 'Xanh băng', swatch: '#A8E0FF' },
-  { id: 'violet', label: 'Tím dịu', swatch: '#C7A8FF' },
+const getRingOptions = (): { id: RingLightColor; label: string; swatch: string }[] => [
+  { id: 'off', label: tr('Tắt', 'Off'), swatch: '#E5E5EA' },
+  { id: 'white', label: tr('Trắng', 'White'), swatch: '#FFFFFF' },
+  { id: 'pink', label: tr('Hồng phấn', 'Pink'), swatch: '#F4A5B8' },
+  { id: 'sunset', label: tr('Hoàng hôn', 'Sunset'), swatch: '#FF9F68' },
+  { id: 'ice', label: tr('Xanh băng', 'Ice blue'), swatch: '#A8E0FF' },
+  { id: 'violet', label: tr('Tím dịu', 'Soft violet'), swatch: '#C7A8FF' },
 ];
 
-const LOOK_OPTIONS: { id: LookPreset; label: string; desc: string }[] = [
-  { id: 'original', label: 'Gốc', desc: 'Tự nhiên' },
-  { id: 'clean', label: 'Trong trẻo', desc: 'Sáng nhẹ' },
-  { id: 'film', label: 'Film', desc: 'Ấm áp' },
-  { id: 'golden', label: 'Nắng vàng', desc: 'Giờ vàng' },
-  { id: 'moody', label: 'Trầm', desc: 'Tương phản' },
-  { id: 'noir', label: 'Đen trắng', desc: 'Cổ điển' },
+const getLookOptions = (): { id: LookPreset; label: string; desc: string }[] => [
+  { id: 'original', label: tr('Gốc', 'Original'), desc: tr('Tự nhiên', 'Natural') },
+  { id: 'clean', label: tr('Trong trẻo', 'Clean'), desc: tr('Sáng nhẹ', 'Soft bright') },
+  { id: 'film', label: 'Film', desc: tr('Ấm áp', 'Warm') },
+  { id: 'golden', label: tr('Nắng vàng', 'Golden'), desc: tr('Giờ vàng', 'Golden hour') },
+  { id: 'moody', label: tr('Trầm', 'Moody'), desc: tr('Tương phản', 'Contrast') },
+  { id: 'noir', label: tr('Đen trắng', 'Noir'), desc: tr('Cổ điển', 'Classic') },
 ];
 
 export default function StudioScreen() {
@@ -56,14 +57,14 @@ export default function StudioScreen() {
       >
         <Text style={styles.screenTitle}>Studio</Text>
         <Text style={styles.screenSub}>
-          Thiết lập ánh sáng và bộ lọc màu trước khi chụp.
+          {tr('Thiết lập ánh sáng và bộ lọc màu trước khi chụp.', 'Set up lighting and color filters before you shoot.')}
         </Text>
 
         {/* Hero Launch Card */}
         <View style={styles.heroCard}>
           <Text style={styles.heroTitle}>Camera Studio</Text>
           <Text style={styles.heroDesc}>
-            Khung ma-nơ-canh, viền nét và hẹn giờ chụp tự động.
+            {tr('Khung ma-nơ-canh, viền nét và hẹn giờ chụp tự động.', 'Mannequin overlay, outline and self-timer.')}
           </Text>
           <Pressable
             onPress={() => router.push('/camera')}
@@ -73,15 +74,15 @@ export default function StudioScreen() {
             ]}
           >
             <Ionicons name="camera" size={18} color="#0B0B0B" />
-            <Text style={styles.heroBtnText}>Mở Camera</Text>
+            <Text style={styles.heroBtnText}>{tr('Mở Camera', 'Open Camera')}</Text>
           </Pressable>
         </View>
 
         {/* Ring Light Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Đèn viền màn hình</Text>
+          <Text style={styles.sectionTitle}>{tr('Đèn viền màn hình', 'Screen ring light')}</Text>
           <View style={styles.chipsGrid}>
-            {RING_OPTIONS.map((opt) => {
+            {getRingOptions().map((opt) => {
               const active = ringLight === opt.id;
               return (
                 <Pressable
@@ -112,9 +113,9 @@ export default function StudioScreen() {
 
         {/* Looks Filter Section */}
         <View style={styles.section}>
-          <Text style={styles.sectionTitle}>Bộ lọc màu</Text>
+          <Text style={styles.sectionTitle}>{tr('Bộ lọc màu', 'Color filters')}</Text>
           <View style={styles.looksGrid}>
-            {LOOK_OPTIONS.map((opt) => {
+            {getLookOptions().map((opt) => {
               const active = lookPreset === opt.id;
               return (
                 <Pressable
@@ -144,7 +145,7 @@ export default function StudioScreen() {
         {/* Latest Shot Preview */}
         {lastCapturedUri ? (
           <View style={styles.section}>
-            <Text style={styles.sectionTitle}>Ảnh vừa chụp</Text>
+            <Text style={styles.sectionTitle}>{tr('Ảnh vừa chụp', 'Latest photo')}</Text>
             <Image
               source={{ uri: lastCapturedUri }}
               style={styles.latestImage}

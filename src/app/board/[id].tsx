@@ -14,7 +14,7 @@ import { Ionicons } from "@expo/vector-icons";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { COLORS, RADIUS, SPACING, TYPOGRAPHY } from "@/constants/design";
-import { POSES, type PoseItem } from "@/data/poses";
+import { getPoses, type PoseItem } from "@/data/poses";
 import { useAppState } from "@/context/AppStateContext";
 
 function resolveImageSource(
@@ -43,7 +43,7 @@ export default function BoardDetailScreen() {
 
   const boardPoses = useMemo<PoseItem[]>(() => {
     const targetIds = isFavorites ? bookmarkedIds : board?.poseIds ?? [];
-    const poseMap = new Map(POSES.map((p) => [p.id, p]));
+    const poseMap = new Map(getPoses().map((p) => [p.id, p]));
     return targetIds
       .map((poseId) => poseMap.get(poseId))
       .filter((p): p is PoseItem => Boolean(p));

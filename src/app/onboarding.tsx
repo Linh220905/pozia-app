@@ -27,7 +27,8 @@ import Animated, {
 import { LegalModal, type LegalDocType } from "@/components/LegalModal";
 import { useAppState } from "@/context/AppStateContext";
 import { useSubscription } from "@/context/SubscriptionContext";
-import { POSES, type PoseCategory } from "@/data/poses";
+import { getPoses, type PoseCategory, type PoseItem } from "@/data/poses";
+import { tr } from '@/i18n';
 
 const HOOK_BEFORE = require("../../assets/onboarding/hook_before.webp");
 const HOOK_AFTER = require("../../assets/onboarding/hook_after.webp");
@@ -79,18 +80,18 @@ const OB = {
   border: "#E8DFE2",
 };
 
-const HOOK_SLIDES = [
+const getHookSlides = () => [
   {
     id: "santorini",
     before: HOOK_BEFORE,
     after: HOOK_AFTER,
     beforeCues: [
-      { label: "Vai gồng cứng", top: 76, left: 16 },
-      { label: "Tay ép sát người", bottom: 76, left: 18 },
+      { label: tr("Vai gồng cứng", "Tense shoulders"), top: 76, left: 16 },
+      { label: tr("Tay ép sát người", "Arms pinned to body"), bottom: 76, left: 18 },
     ],
     afterCues: [
-      { label: "Góc nghiêng 45°", top: 72, right: 16 },
-      { label: "Tựa nhẹ tự nhiên", bottom: 76, right: 18 },
+      { label: tr("Góc nghiêng 45°", "45° angle"), top: 72, right: 16 },
+      { label: tr("Tựa nhẹ tự nhiên", "Natural lean"), bottom: 76, right: 18 },
     ],
   },
   {
@@ -98,75 +99,57 @@ const HOOK_SLIDES = [
     before: PAYWALL_BEFORE,
     after: PAYWALL_AFTER,
     beforeCues: [
-      { label: "Tay đan gượng gạo", bottom: 72, left: 16 },
-      { label: "Ánh nhìn hơi căng", top: 78, left: 18 },
+      { label: tr("Tay đan gượng gạo", "Awkward clasped hands"), bottom: 72, left: 16 },
+      { label: tr("Ánh nhìn hơi căng", "Tense gaze"), top: 78, left: 18 },
     ],
     afterCues: [
-      { label: "Nâng ly thanh lịch", bottom: 72, right: 16 },
-      { label: "Nghiêng đầu tự nhiên", top: 76, right: 18 },
+      { label: tr("Nâng ly thanh lịch", "Elegant glass raise"), bottom: 72, right: 16 },
+      { label: tr("Nghiêng đầu tự nhiên", "Natural head tilt"), top: 76, right: 18 },
     ],
   },
 ];
 
-const FEEL_OPTIONS = [
-  "Mình hay bị đơ cứng",
-  "Mình suy nghĩ quá nhiều từng chi tiết",
-  "Mình thường né ống kính",
-  "Mình ổn, chỉ muốn chụp đẹp hơn",
+const getFeelOptions = () => [
+  tr("Mình hay bị đơ cứng", "I tend to freeze up"),
+  tr("Mình suy nghĩ quá nhiều từng chi tiết", "I overthink every detail"),
+  tr("Mình thường né ống kính", "I usually avoid the camera"),
+  tr("Mình ổn, chỉ muốn chụp đẹp hơn", "I'm fine, I just want better photos"),
 ];
 
-const STRUGGLE_OPTIONS: {
+const getStruggleOptions = (): {
   id: string;
   label: string;
   icon: keyof typeof Ionicons.glyphMap;
-}[] = [
-  { id: "pose", label: "Mình không biết tạo dáng thế nào", icon: "body-outline" },
+}[] => [
+  { id: "pose", label: tr("Mình không biết tạo dáng thế nào", "I don't know how to pose"), icon: "body-outline" },
   {
     id: "spot",
-    label: "Không biết dáng nào hợp nơi mình đứng",
+    label: tr("Không biết dáng nào hợp nơi mình đứng", "I don't know which pose fits the spot"),
     icon: "location-outline",
   },
-  { id: "light", label: "Ánh sáng không bao giờ đẹp", icon: "bulb-outline" },
+  { id: "light", label: tr("Ánh sáng không bao giờ đẹp", "The lighting is never right"), icon: "bulb-outline" },
   {
     id: "friends",
-    label: "Chụp cùng bạn bè hoặc người yêu",
+    label: tr("Chụp cùng bạn bè hoặc người yêu", "Posing with friends or a partner"),
     icon: "people-outline",
   },
   {
     id: "flat",
-    label: "Ảnh chụp xong trông nhạt nhòa",
+    label: tr("Ảnh chụp xong trông nhạt nhòa", "My photos look flat"),
     icon: "sparkles-outline",
   },
 ];
 
-const OCCASION_CARDS: {
+const getOccasionCards = (): {
   id: PoseCategory;
   title: string;
   subtitle: string;
-}[] = [
-  { id: "Travel", title: "Du lịch", subtitle: "Khung cảnh đẹp, lưu giữ kỷ niệm" },
-  { id: "Cafe", title: "Hẹn hò & Cafe", subtitle: "Ánh đèn dịu, góc ngồi tự nhiên" },
-  { id: "Street", title: "Hàng ngày", subtitle: "Ảnh đẹp mỗi ngày thật dễ dàng" },
-  { id: "Couple", title: "Đi cùng người thương", subtitle: "Khoảnh khắc tình cảm tự nhiên" },
-  { id: "Mirror", title: "Chụp gương", subtitle: "Góc máy gọn gàng, tôn dáng" },
-];
-
-const STUDIO_REVIEWS = [
-  {
-    quote:
-      "“Cuối cùng cũng biết để tay ở đâu haha. Trước đây tấm nào cũng đứng y chang một kiểu.”",
-    author: "Minh Anh • App Store",
-  },
-  {
-    quote:
-      "“Cực kỳ tiện mỗi lần đi cafe hay du lịch mà không biết tạo dáng sao cho tự nhiên.”",
-    author: "Thảo Vy • App Store",
-  },
-  {
-    quote:
-      "“Ý tưởng dáng vừa sáng tạo vừa dễ làm theo. Nhờ bạn chụp hộ cũng chuẩn góc luôn!”",
-    author: "Khánh Linh • App Store",
-  },
+}[] => [
+  { id: "Travel", title: tr("Du lịch", "Travel"), subtitle: tr("Khung cảnh đẹp, lưu giữ kỷ niệm", "Beautiful scenery, lasting memories") },
+  { id: "Cafe", title: tr("Hẹn hò & Cafe", "Dates & Cafes"), subtitle: tr("Ánh đèn dịu, góc ngồi tự nhiên", "Soft light, natural seated poses") },
+  { id: "Street", title: tr("Hàng ngày", "Everyday"), subtitle: tr("Ảnh đẹp mỗi ngày thật dễ dàng", "Great photos every day, made easy") },
+  { id: "Couple", title: tr("Đi cùng người thương", "With your partner"), subtitle: tr("Khoảnh khắc tình cảm tự nhiên", "Natural romantic moments") },
+  { id: "Mirror", title: tr("Chụp gương", "Mirror shots"), subtitle: tr("Góc máy gọn gàng, tôn dáng", "Clean, flattering angles") },
 ];
 
 function RingProgress({
@@ -252,7 +235,7 @@ export default function OnboardingScreen() {
   const [statPct, setStatPct] = useState(0);
   const [scanFound, setScanFound] = useState(false);
   const [gender, setGender] = useState<"women" | "men" | "All" | null>(null);
-  const [feelChoice, setFeelChoice] = useState<string>(FEEL_OPTIONS[0]);
+  const [feelChoice, setFeelChoice] = useState<string>(getFeelOptions()[0]);
   const [struggles, setStruggles] = useState<string[]>(["spot"]);
   const [occasionIdx, setOccasionIdx] = useState(0);
   const [buildPct, setBuildPct] = useState(12);
@@ -267,41 +250,41 @@ export default function OnboardingScreen() {
   const [showPaywallClose, setShowPaywallClose] = useState(false);
   const [legalDoc, setLegalDoc] = useState<LegalDocType | null>(null);
 
-  // Sample real poses from local POSES library
+  // Sample real poses from local pose library
   const womanMannequin = useMemo(
     () =>
-      POSES.find((p) => p.gender === "women" && !p.isBorrowedTemp) ?? POSES[0],
+      getPoses().find((p) => p.gender === "women" && !p.isBorrowedTemp) ?? getPoses()[0],
     []
   );
   const manMannequin = useMemo(
-    () => POSES.find((p) => p.gender === "men" && !p.isBorrowedTemp) ?? POSES[0],
+    () => getPoses().find((p) => p.gender === "men" && !p.isBorrowedTemp) ?? getPoses()[0],
     []
   );
   const coupleMannequin = useMemo(
     () =>
-      POSES.find((p) => p.category === "Couple" && !p.isBorrowedTemp) ??
-      POSES[0],
+      getPoses().find((p) => p.category === "Couple" && !p.isBorrowedTemp) ??
+      getPoses()[0],
     []
   );
   const friendsMannequin = useMemo(
     () =>
-      POSES.find((p) => p.category === "Together" && !p.isBorrowedTemp) ??
+      getPoses().find((p) => p.category === "Together" && !p.isBorrowedTemp) ??
       coupleMannequin,
     [coupleMannequin]
   );
 
   const fullPoses = useMemo(() => {
-    const map = new Map(POSES.map((p) => [p.id, p]));
+    const map = new Map(getPoses().map((p) => [p.id, p]));
     const matched = FULL_SHOWCASE_IDS.map((id) => map.get(id)).filter(
-      (p): p is (typeof POSES)[number] => Boolean(p)
+      (p): p is PoseItem => Boolean(p)
     );
-    return matched.length >= 12 ? matched : POSES.slice(0, 12);
+    return matched.length >= 12 ? matched : getPoses().slice(0, 12);
   }, []);
 
   const showcaseRow1 = useMemo(() => fullPoses.slice(0, 6), [fullPoses]);
   const showcaseRow2 = useMemo(() => fullPoses.slice(6, 12), [fullPoses]);
   const pickedPoses = useMemo(() => {
-    const targetCat = OCCASION_CARDS[occasionIdx]?.id ?? "Travel";
+    const targetCat = getOccasionCards()[occasionIdx]?.id ?? "Travel";
     const list = fullPoses.filter(
       (p) =>
         (!gender || gender === "All" || p.gender === gender) &&
@@ -363,7 +346,7 @@ export default function OnboardingScreen() {
           setHookView("after");
         } else {
           setHookView("before");
-          setHookIdx((i) => (i + 1) % HOOK_SLIDES.length);
+          setHookIdx((i) => (i + 1) % getHookSlides().length);
         }
       },
       hookView === "before" ? 2450 : 2550
@@ -462,7 +445,7 @@ export default function OnboardingScreen() {
 
   const finishOnboarding = async () => {
     setPreferredGender(gender ?? "All");
-    setPreferredCategories([OCCASION_CARDS[occasionIdx]?.id ?? "Travel"]);
+    setPreferredCategories([getOccasionCards()[occasionIdx]?.id ?? "Travel"]);
     completeOnboarding();
     try {
       await Camera.requestCameraPermissionsAsync();
@@ -480,10 +463,10 @@ export default function OnboardingScreen() {
   };
 
   const primaryStruggleLabel =
-    STRUGGLE_OPTIONS.find((s) => s.id === struggles[0])?.label ??
-    STRUGGLE_OPTIONS[1].label;
+    getStruggleOptions().find((s) => s.id === struggles[0])?.label ??
+    getStruggleOptions()[1].label;
 
-  const currentSlide = HOOK_SLIDES[hookIdx];
+  const currentSlide = getHookSlides()[hookIdx];
 
   // STEP 0: DARK SPLASH HOOK (frame_01)
   if (step === 0) {
@@ -522,13 +505,13 @@ export default function OnboardingScreen() {
 
         <View style={styles.splashBottom}>
           <Text style={styles.splashHeadline}>
-            Đẹp tự nhiên{"\n"}không phải ngẫu nhiên.
+            {tr("Đẹp tự nhiên\nkhông phải ngẫu nhiên.", "Natural beauty\nisn't an accident.")}
           </Text>
           <Pressable
             style={styles.splashBtn}
             onPress={() => setStep(1)}
           >
-            <Text style={styles.splashBtnText}>Bắt đầu</Text>
+            <Text style={styles.splashBtnText}>{tr("Bắt đầu", "Get started")}</Text>
           </Pressable>
         </View>
       </View>
@@ -574,7 +557,7 @@ export default function OnboardingScreen() {
                 resizeMode="cover"
               />
               <View style={styles.paywallBadge}>
-                <Text style={styles.paywallBadgeText}>TRƯỚC</Text>
+                <Text style={styles.paywallBadgeText}>{tr("TRƯỚC", "BEFORE")}</Text>
               </View>
             </View>
             <View style={styles.paywallImgCard}>
@@ -584,22 +567,22 @@ export default function OnboardingScreen() {
                 resizeMode="cover"
               />
               <View style={styles.paywallBadge}>
-                <Text style={styles.paywallBadgeText}>SAU</Text>
+                <Text style={styles.paywallBadgeText}>{tr("SAU", "AFTER")}</Text>
               </View>
             </View>
           </View>
 
           <Text style={styles.paywallHeadline}>
-            Không phải do bạn.{"\n"}Là do{" "}
-            <Text style={styles.paywallAccent}>dáng chụp.</Text>
+            {tr("Không phải do bạn.\nLà do ", "It's not you.\nIt's the ")}
+            <Text style={styles.paywallAccent}>{tr("dáng chụp.", "pose.")}</Text>
           </Text>
 
           <View style={styles.paywallBenefits}>
             {[
-              "Dáng ma-nơ-canh hiện trực tiếp trên camera",
-              "Đủ dáng cho mọi khung cảnh & dịp đặc biệt",
-              "Bộ lọc màu xu hướng như G7X, Golden Hour",
-              "Đèn Ring Light & tải ảnh mẫu tùy chỉnh",
+              tr("Dáng ma-nơ-canh hiện trực tiếp trên camera", "Mannequin poses right on your live camera"),
+              tr("Đủ dáng cho mọi khung cảnh & dịp đặc biệt", "Poses for every scene & special occasion"),
+              tr("Bộ lọc màu xu hướng như G7X, Golden Hour", "Trendy color looks like G7X, Golden Hour"),
+              tr("Đèn Ring Light & tải ảnh mẫu tùy chỉnh", "Ring light & custom reference overlays"),
             ].map((item) => (
               <View key={item} style={styles.paywallBenefitRow}>
                 <View style={styles.wineCheckDot}>
@@ -620,7 +603,7 @@ export default function OnboardingScreen() {
               ]}
             >
               <View style={styles.planHeadRow}>
-                <Text style={styles.planTitle}>Hàng tuần</Text>
+                <Text style={styles.planTitle}>{tr("Hàng tuần", "Weekly")}</Text>
                 <View
                   style={[
                     styles.radioCircle,
@@ -635,8 +618,8 @@ export default function OnboardingScreen() {
               <Text style={styles.planPrice}>
                 {weeklyPackage?.product.priceString ?? "49.000đ"}
               </Text>
-              <Text style={styles.planUnit}>mỗi tuần</Text>
-              <Text style={styles.planFoot}>Không ràng buộc</Text>
+              <Text style={styles.planUnit}>{tr("mỗi tuần", "per week")}</Text>
+              <Text style={styles.planFoot}>{tr("Không ràng buộc", "No commitment")}</Text>
             </Pressable>
 
             <Pressable
@@ -650,7 +633,7 @@ export default function OnboardingScreen() {
                 <Text style={styles.saveTagText}>-85%</Text>
               </View>
               <View style={styles.planHeadRow}>
-                <Text style={styles.planTitle}>Hàng năm</Text>
+                <Text style={styles.planTitle}>{tr("Hàng năm", "Yearly")}</Text>
                 <View
                   style={[
                     styles.radioCircle,
@@ -665,8 +648,12 @@ export default function OnboardingScreen() {
               <Text style={styles.planPrice}>
                 {yearlyPackage?.product.priceString ?? "299.000đ"}
               </Text>
-              <Text style={styles.planUnit}>mỗi năm</Text>
-              <Text style={styles.planFoot}>≈ 5.750đ / tuần</Text>
+              <Text style={styles.planUnit}>{tr("mỗi năm", "per year")}</Text>
+              <Text style={styles.planFoot}>
+                {yearlyPackage?.product.pricePerWeekString
+                  ? `≈ ${yearlyPackage.product.pricePerWeekString} / ${tr("tuần", "week")}`
+                  : tr("≈ 5.750đ / tuần", "Best value")}
+              </Text>
             </Pressable>
           </View>
 
@@ -676,7 +663,7 @@ export default function OnboardingScreen() {
               size={14}
               color={OB.muted}
             />
-            <Text style={styles.cancelText}>Hủy bất cứ lúc nào</Text>
+            <Text style={styles.cancelText}>{tr("Hủy bất cứ lúc nào", "Cancel anytime")}</Text>
           </View>
           {purchaseError && (
             <Text style={styles.purchaseErrorText}>{purchaseError}</Text>
@@ -699,7 +686,7 @@ export default function OnboardingScreen() {
           {isPurchasing ? (
             <ActivityIndicator color="#FFFFFF" />
           ) : (
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           )}
         </Pressable>
 
@@ -707,17 +694,17 @@ export default function OnboardingScreen() {
           {showPaywallClose && (
             <>
               <Pressable onPress={finishOnboarding}>
-                <Text style={styles.legalLink}>Tiếp tục miễn phí</Text>
+                <Text style={styles.legalLink}>{tr("Tiếp tục miễn phí", "Continue for free")}</Text>
               </Pressable>
               <Text style={styles.legalDot}>•</Text>
             </>
           )}
           <Pressable onPress={() => setLegalDoc("terms")}>
-            <Text style={styles.legalLink}>Điều khoản</Text>
+            <Text style={styles.legalLink}>{tr("Điều khoản", "Terms")}</Text>
           </Pressable>
           <Text style={styles.legalDot}>•</Text>
           <Pressable onPress={() => setLegalDoc("privacy")}>
-            <Text style={styles.legalLink}>Bảo mật</Text>
+            <Text style={styles.legalLink}>{tr("Bảo mật", "Privacy")}</Text>
           </Pressable>
         </View>
         <LegalModal
@@ -770,13 +757,13 @@ export default function OnboardingScreen() {
           <View>
             <Text style={styles.h1}>
               {hookView === "before"
-                ? "Tại sao ảnh chụp mãi\nchẳng giống bạn?"
-                : "Không phải do bạn.\nLà do dáng chụp."}
+                ? tr("Tại sao ảnh chụp mãi\nchẳng giống bạn?", "Why don't your photos\nlook like you?")
+                : tr("Không phải do bạn.\nLà do dáng chụp.", "It's not you.\nIt's the pose.")}
             </Text>
             <Text style={styles.sub}>
               {hookView === "before"
-                ? "Chỉ một vài thói quen nhỏ khi đứng trước ống kính..."
-                : "Cùng một chỗ, cùng khoảnh khắc, chỉ khác vài chi tiết nhỏ."}
+                ? tr("Chỉ một vài thói quen nhỏ khi đứng trước ống kính...", "Just a few small habits in front of the camera...")
+                : tr("Cùng một chỗ, cùng khoảnh khắc, chỉ khác vài chi tiết nhỏ.", "Same spot, same moment, just a few small changes.")}
             </Text>
 
             <View style={styles.hookCard}>
@@ -823,7 +810,7 @@ export default function OnboardingScreen() {
                     hookView === "before" && styles.hookPillTextSelected,
                   ]}
                 >
-                  Trước
+                  {tr("Trước", "Before")}
                 </Text>
               </Pressable>
 
@@ -843,7 +830,7 @@ export default function OnboardingScreen() {
                     hookView === "after" && styles.hookPillTextSelected,
                   ]}
                 >
-                  Sau
+                  {tr("Sau", "After")}
                 </Text>
               </Pressable>
 
@@ -898,7 +885,7 @@ export default function OnboardingScreen() {
 
               {/* Carousel Dots */}
               <View style={styles.hookDotsRow}>
-                {HOOK_SLIDES.map((s, idx) => (
+                {getHookSlides().map((s, idx) => (
                   <Pressable
                     key={s.id}
                     onPress={() => setHookIdx(idx)}
@@ -913,7 +900,7 @@ export default function OnboardingScreen() {
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(2)}>
-            <Text style={styles.darkCtaText}>Xem cách làm</Text>
+            <Text style={styles.darkCtaText}>{tr("Xem cách làm", "See how")}</Text>
           </Pressable>
         </Animated.View>
       )}
@@ -922,9 +909,9 @@ export default function OnboardingScreen() {
       {step === 2 && (
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
-            <Text style={styles.h1}>Dáng chụp nào hợp{"\n"}với bạn?</Text>
+            <Text style={styles.h1}>{tr("Dáng chụp nào hợp\nvới bạn?", "Which poses\nsuit you?")}</Text>
             <Text style={styles.sub}>
-              Bạn có thể đổi lại bất cứ lúc nào trong Cài đặt.
+              {tr("Bạn có thể đổi lại bất cứ lúc nào trong Cài đặt.", "You can change this anytime in Settings.")}
             </Text>
 
             <View style={styles.genderPairRow}>
@@ -953,7 +940,7 @@ export default function OnboardingScreen() {
                     ]}
                   />
                 </View>
-                <Text style={styles.genderLabel}>Dáng Nữ</Text>
+                <Text style={styles.genderLabel}>{tr("Dáng Nữ", "Women's poses")}</Text>
               </Pressable>
 
               <Pressable
@@ -981,7 +968,7 @@ export default function OnboardingScreen() {
                     ]}
                   />
                 </View>
-                <Text style={styles.genderLabel}>Dáng Nam</Text>
+                <Text style={styles.genderLabel}>{tr("Dáng Nam", "Men's poses")}</Text>
               </Pressable>
             </View>
 
@@ -992,7 +979,7 @@ export default function OnboardingScreen() {
               }}
               style={{ alignItems: "center", marginTop: 28 }}
             >
-              <Text style={styles.showBothText}>Xem cả hai</Text>
+              <Text style={styles.showBothText}>{tr("Xem cả hai", "Show both")}</Text>
             </Pressable>
           </View>
           <View />
@@ -1004,14 +991,14 @@ export default function OnboardingScreen() {
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
             <Text style={styles.h1}>
-              Khi có người chụp ảnh{"\n"}cho bạn...
+              {tr("Khi có người chụp ảnh\ncho bạn...", "When someone takes\nyour photo...")}
             </Text>
             <Text style={styles.sub}>
-              Vài câu hỏi nhanh để Pozia thiết lập riêng cho bạn.
+              {tr("Vài câu hỏi nhanh để Pozia thiết lập riêng cho bạn.", "A few quick questions so Pozia can set things up for you.")}
             </Text>
 
             <View style={styles.listGap}>
-              {FEEL_OPTIONS.map((opt) => {
+              {getFeelOptions().map((opt) => {
                 const active = feelChoice === opt;
                 return (
                   <Pressable
@@ -1059,22 +1046,20 @@ export default function OnboardingScreen() {
                 textColor="#FFFFFF"
               />
               <Text style={styles.statQuote}>
-                người chia sẻ rằng lo lắng mình trông thế nào khiến họ mất tự
-                nhiên trước ống kính.
+                {tr("người chia sẻ rằng lo lắng mình trông thế nào khiến họ mất tự nhiên trước ống kính.", "of people say worrying about how they look makes them stiff in front of the camera.")}
               </Text>
-              <Text style={styles.statSource}>Nguồn: Nghiên cứu toàn cầu</Text>
+              <Text style={styles.statSource}>{tr("Nguồn: Nghiên cứu toàn cầu", "Source: Global survey")}</Text>
             </View>
 
-            <Text style={styles.overlineWine}>ĐÃ GHI NHẬN</Text>
-            <Text style={styles.h1}>Hay bị đơ? Đã có{"\n"}Pozia lo.</Text>
+            <Text style={styles.overlineWine}>{tr("ĐÃ GHI NHẬN", "GOT IT")}</Text>
+            <Text style={styles.h1}>{tr("Hay bị đơ? Đã có\nPozia lo.", "Freeze up?\nPozia's got you.")}</Text>
             <Text style={styles.sub}>
-              Mỗi dáng đều chỉ rõ tay, vai và cằm đặt ở đâu. Không cần phải tự
-              nghĩ.
+              {tr("Mỗi dáng đều chỉ rõ tay, vai và cằm đặt ở đâu. Không cần phải tự nghĩ.", "Every pose shows exactly where your hands, shoulders and chin go. No guesswork.")}
             </Text>
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(5)}>
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           </Pressable>
         </Animated.View>
       )}
@@ -1084,12 +1069,12 @@ export default function OnboardingScreen() {
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
             <Text style={styles.h1}>
-              Điều gì cản trở một{"\n"}bức ảnh đẹp?
+              {tr("Điều gì cản trở một\nbức ảnh đẹp?", "What gets in the way\nof a great photo?")}
             </Text>
-            <Text style={styles.sub}>Chọn tất cả những điều bạn thấy quen.</Text>
+            <Text style={styles.sub}>{tr("Chọn tất cả những điều bạn thấy quen.", "Select everything that sounds familiar.")}</Text>
 
             <View style={styles.listGap}>
-              {STRUGGLE_OPTIONS.map((item) => {
+              {getStruggleOptions().map((item) => {
                 const active = struggles.includes(item.id);
                 return (
                   <Pressable
@@ -1126,11 +1111,11 @@ export default function OnboardingScreen() {
                 <Ionicons name="checkmark" size={11} color="#FFFFFF" />
               </View>
               <Text style={styles.selectedCountText}>
-                Đã chọn {struggles.length} — bạn có thể tiếp tục.
+                {tr(`Đã chọn ${struggles.length} — bạn có thể tiếp tục.`, `${struggles.length} selected — you can continue.`)}
               </Text>
             </View>
             <Pressable style={styles.darkCtaBtn} onPress={() => setStep(6)}>
-              <Text style={styles.darkCtaText}>Tiếp tục</Text>
+              <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
             </Pressable>
           </View>
         </Animated.View>
@@ -1140,8 +1125,8 @@ export default function OnboardingScreen() {
       {step === 6 && (
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
-            <Text style={styles.h1}>Sắp tới bạn có dịp gì{"\n"}không?</Text>
-            <Text style={styles.sub}>Pozia sẽ chuẩn bị sẵn bộ dáng cho bạn.</Text>
+            <Text style={styles.h1}>{tr("Sắp tới bạn có dịp gì\nkhông?", "Any occasion\ncoming up?")}</Text>
+            <Text style={styles.sub}>{tr("Pozia sẽ chuẩn bị sẵn bộ dáng cho bạn.", "Pozia will prepare a pose set for you.")}</Text>
 
             <ScrollView
               horizontal
@@ -1156,14 +1141,14 @@ export default function OnboardingScreen() {
                 );
                 const clamped = Math.max(
                   0,
-                  Math.min(OCCASION_CARDS.length - 1, idx)
+                  Math.min(getOccasionCards().length - 1, idx)
                 );
                 if (clamped !== occasionIdx) {
                   setOccasionIdx(clamped);
                 }
               }}
             >
-              {OCCASION_CARDS.map((card, idx) => {
+              {getOccasionCards().map((card, idx) => {
                 const realPhotos = [
                   OCCASION_TRAVEL,
                   OCCASION_CAFE,
@@ -1188,7 +1173,7 @@ export default function OnboardingScreen() {
             </ScrollView>
 
             <View style={styles.occasionDots}>
-              {OCCASION_CARDS.map((c, idx) => (
+              {getOccasionCards().map((c, idx) => (
                 <View
                   key={c.id}
                   style={[
@@ -1200,15 +1185,15 @@ export default function OnboardingScreen() {
             </View>
 
             <Text style={styles.occasionTitle}>
-              {OCCASION_CARDS[occasionIdx].title}
+              {getOccasionCards()[occasionIdx].title}
             </Text>
             <Text style={styles.occasionSub}>
-              {OCCASION_CARDS[occasionIdx].subtitle}
+              {getOccasionCards()[occasionIdx].subtitle}
             </Text>
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(7)}>
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           </Pressable>
         </Animated.View>
       )}
@@ -1221,30 +1206,30 @@ export default function OnboardingScreen() {
         >
           <RingProgress percent={buildPct} size={136} stroke={10} />
           <Text style={[styles.h2, { marginTop: 20 }]}>
-            Đang dựng Studio của bạn
+            {tr("Đang dựng Studio của bạn", "Building your Studio")}
           </Text>
           <Text style={styles.buildStatus}>
             {buildPct < 45
-              ? "Đang lên lịch buổi chụp đầu..."
+              ? tr("Đang lên lịch buổi chụp đầu...", "Planning your first shoot...")
               : buildPct < 85
-              ? "Đang thiết lập ánh sáng..."
-              : "Hoàn tất"}
+              ? tr("Đang thiết lập ánh sáng...", "Setting up lighting...")
+              : tr("Hoàn tất", "Done")}
           </Text>
 
           <View style={[styles.listGap, { width: "100%", marginTop: 22 }]}>
             {[
               {
-                k: "Buổi chụp đầu",
-                v: OCCASION_CARDS[occasionIdx].title,
+                k: tr("Buổi chụp đầu", "First shoot"),
+                v: getOccasionCards()[occasionIdx].title,
                 done: buildPct >= 40,
               },
               {
-                k: "Ánh sáng",
-                v: "Ánh sáng ấm dịu phía trước",
+                k: tr("Ánh sáng", "Lighting"),
+                v: tr("Ánh sáng ấm dịu phía trước", "Soft warm front light"),
                 done: buildPct >= 75,
               },
               {
-                k: "Bộ lọc",
+                k: tr("Bộ lọc", "Filter"),
                 v: "Soft Flash, Overcast Moody",
                 done: buildPct >= 98,
               },
@@ -1268,26 +1253,6 @@ export default function OnboardingScreen() {
             ))}
           </View>
 
-          <Text style={[styles.downloadsText, { marginTop: 22 }]}>
-            500.000+ lượt tải
-          </Text>
-          <View style={styles.reviewBox}>
-            <Text style={styles.reviewQuote}>
-              {
-                STUDIO_REVIEWS[
-                  buildPct < 45 ? 0 : buildPct < 85 ? 1 : 2
-                ].quote
-              }
-            </Text>
-            <Text style={styles.reviewAuthor}>
-              ★★★★★{"  "}
-              {
-                STUDIO_REVIEWS[
-                  buildPct < 45 ? 0 : buildPct < 85 ? 1 : 2
-                ].author
-              }
-            </Text>
-          </View>
         </Animated.View>
       )}
 
@@ -1298,14 +1263,14 @@ export default function OnboardingScreen() {
             <View style={styles.echoPill}>
               <Ionicons name="checkmark" size={13} color={OB.ink} />
               <Text style={styles.echoText} numberOfLines={1}>
-                Bạn đã chọn: “{primaryStruggleLabel}”
+                {tr("Bạn đã chọn", "You picked")}: “{primaryStruggleLabel}”
               </Text>
             </View>
 
-            <Text style={styles.overlineWine}>STUDIO CỦA BẠN · 1/4</Text>
-            <Text style={styles.h1}>Dáng hợp nơi bạn đứng.</Text>
+            <Text style={styles.overlineWine}>{tr("STUDIO CỦA BẠN", "YOUR STUDIO")} · 1/4</Text>
+            <Text style={styles.h1}>{tr("Dáng hợp nơi bạn đứng.", "Poses that fit your spot.")}</Text>
             <Text style={styles.sub}>
-              Hướng camera vào cảnh, Pozia gợi ý dáng ngay.
+              {tr("Hướng camera vào cảnh, Pozia gợi ý dáng ngay.", "Point the camera at the scene and Pozia suggests a pose.")}
             </Text>
 
             <View style={styles.studioFrame}>
@@ -1322,9 +1287,9 @@ export default function OnboardingScreen() {
                   entering={FadeIn.duration(350)}
                   source={
                     (
-                      POSES.find((p) => p.id === "c1-cafe-carette-tea") ??
-                      POSES.find((p) => p.category === "Cafe") ??
-                      POSES[0]
+                      getPoses().find((p) => p.id === "c1-cafe-carette-tea") ??
+                      getPoses().find((p) => p.category === "Cafe") ??
+                      getPoses()[0]
                     ).cardImage
                   }
                   style={[styles.fillImg, { position: "absolute" }]}
@@ -1347,14 +1312,14 @@ export default function OnboardingScreen() {
                   color="#FFFFFF"
                 />
                 <Text style={styles.scanPillText}>
-                  {scanFound ? "Đã gợi ý dáng phù hợp" : "Đang quét cảnh..."}
+                  {scanFound ? tr("Đã gợi ý dáng phù hợp", "Pose suggested") : tr("Đang quét cảnh...", "Scanning scene...")}
                 </Text>
               </View>
             </View>
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(9)}>
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           </Pressable>
         </Animated.View>
       )}
@@ -1363,10 +1328,10 @@ export default function OnboardingScreen() {
       {step === 9 && (
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
-            <Text style={styles.overlineWine}>STUDIO CỦA BẠN · 2/4</Text>
-            <Text style={styles.h1}>Dáng hiện trực tiếp{"\n"}trên camera.</Text>
+            <Text style={styles.overlineWine}>{tr("STUDIO CỦA BẠN", "YOUR STUDIO")} · 2/4</Text>
+            <Text style={styles.h1}>{tr("Dáng hiện trực tiếp\ntrên camera.", "Poses live\non your camera.")}</Text>
             <Text style={styles.sub}>
-              Đứng khớp theo khung hoặc nhờ bạn chụp hộ.
+              {tr("Đứng khớp theo khung hoặc nhờ bạn chụp hộ.", "Match the outline yourself or have a friend shoot.")}
             </Text>
 
             <View style={styles.studioFrame}>
@@ -1386,7 +1351,7 @@ export default function OnboardingScreen() {
               <Image
                 source={
                   (
-                    POSES.find(
+                    getPoses().find(
                       (p) =>
                         p.id ===
                         (studioMode === "Solo"
@@ -1411,10 +1376,10 @@ export default function OnboardingScreen() {
             <View style={styles.studioSegment}>
               {(
                 [
-                  { id: "Solo", label: "Một mình" },
-                  { id: "Friends", label: "Bạn bè" },
-                  { id: "Couple", label: "Cặp đôi" },
-                  { id: "Group", label: "Nhóm" },
+                  { id: "Solo", label: tr("Một mình", "Solo") },
+                  { id: "Friends", label: tr("Bạn bè", "Friends") },
+                  { id: "Couple", label: tr("Cặp đôi", "Couple") },
+                  { id: "Group", label: tr("Nhóm", "Group") },
                 ] as const
               ).map((tab) => (
                 <Pressable
@@ -1442,7 +1407,7 @@ export default function OnboardingScreen() {
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(10)}>
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           </Pressable>
         </Animated.View>
       )}
@@ -1451,13 +1416,12 @@ export default function OnboardingScreen() {
       {step === 10 && (
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
-            <Text style={styles.overlineWine}>STUDIO CỦA BẠN · 3/4</Text>
+            <Text style={styles.overlineWine}>{tr("STUDIO CỦA BẠN", "YOUR STUDIO")} · 3/4</Text>
             <Text style={styles.h1}>
-              Ánh sáng Ring Light{"\n"}dịu da mọi lúc.
+              {tr("Ánh sáng Ring Light\ndịu da mọi lúc.", "Ring light for\nflattering skin anytime.")}
             </Text>
             <Text style={styles.sub}>
-              Bật viền sáng nhẹ nhàng cho selfie thiếu sáng hoặc quán cafe tối.
-              Vẫn giữ nguyên nét tự nhiên.
+              {tr("Bật viền sáng nhẹ nhàng cho selfie thiếu sáng hoặc quán cafe tối. Vẫn giữ nguyên nét tự nhiên.", "Turn on a soft light ring for low-light selfies or dim cafes. Still looks natural.")}
             </Text>
 
             <View
@@ -1485,10 +1449,10 @@ export default function OnboardingScreen() {
 
             <View style={styles.thumbRow}>
               {[
-                { label: "Nguyên bản", color: "#E5E5EA" },
-                { label: "Hồng phấn", color: "#F4A5B8" },
-                { label: "Hoàng hôn", color: "#FFB074" },
-                { label: "Sương mai", color: "#9DD6FF" },
+                { label: tr("Nguyên bản", "Original"), color: "#E5E5EA" },
+                { label: tr("Hồng phấn", "Pink"), color: "#F4A5B8" },
+                { label: tr("Hoàng hôn", "Sunset"), color: "#FFB074" },
+                { label: tr("Sương mai", "Morning mist"), color: "#9DD6FF" },
               ].map((item, idx) => (
                 <Pressable
                   key={item.label}
@@ -1520,7 +1484,7 @@ export default function OnboardingScreen() {
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(11)}>
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           </Pressable>
         </Animated.View>
       )}
@@ -1529,11 +1493,10 @@ export default function OnboardingScreen() {
       {step === 11 && (
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
-            <Text style={styles.overlineWine}>STUDIO CỦA BẠN · 4/4</Text>
-            <Text style={styles.h1}>Một chạm hoàn thiện{"\n"}bức ảnh.</Text>
+            <Text style={styles.overlineWine}>{tr("STUDIO CỦA BẠN", "YOUR STUDIO")} · 4/4</Text>
+            <Text style={styles.h1}>{tr("Một chạm hoàn thiện\nbức ảnh.", "One tap to finish\nyour photo.")}</Text>
             <Text style={styles.sub}>
-              Bộ lọc màu Studio tinh chỉnh sắc độ tức thì — bạn và dáng chụp vẫn
-              tự nhiên như bản gốc.
+              {tr("Bộ lọc màu Studio tinh chỉnh sắc độ tức thì — bạn và dáng chụp vẫn tự nhiên như bản gốc.", "Studio color looks adjust tones instantly — you and your pose stay as natural as the original.")}
             </Text>
 
             <View style={styles.lookGridTop}>
@@ -1565,20 +1528,20 @@ export default function OnboardingScreen() {
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(12)}>
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           </Pressable>
         </Animated.View>
       )}
 
-      {/* STEP 12: 200+ POSES WAITING (frame_51) */}
+      {/* STEP 12: 200+ POSE LIBRARY WAITING (frame_51) */}
       {step === 12 && (
         <Animated.View entering={FadeIn.duration(220)} style={styles.bodyWrap}>
           <View>
             <Text style={styles.h1}>
-              200+ dáng chụp{"\n"}đang chờ bạn.
+              {tr("200+ dáng chụp\nđang chờ bạn.", "200+ poses\nwaiting for you.")}
             </Text>
             <Text style={styles.sub}>
-              Đầy đủ chủ đề Du lịch, Quán Cafe, Đường phố, Gương và Cặp đôi.
+              {tr("Đầy đủ chủ đề Du lịch, Quán Cafe, Đường phố, Gương và Cặp đôi.", "Travel, Cafe, Street, Mirror and Couple themes.")}
             </Text>
 
             <ScrollView
@@ -1616,20 +1579,20 @@ export default function OnboardingScreen() {
             <View style={styles.countsRow}>
               <View>
                 <Text style={styles.countNum}>160+</Text>
-                <Text style={styles.countLabel}>Cá nhân</Text>
+                <Text style={styles.countLabel}>{tr("Cá nhân", "Solo")}</Text>
               </View>
               <View>
                 <Text style={styles.countNum}>25+</Text>
-                <Text style={styles.countLabel}>Cặp đôi</Text>
+                <Text style={styles.countLabel}>{tr("Cặp đôi", "Couple")}</Text>
               </View>
               <View>
                 <Text style={styles.countNum}>15+</Text>
-                <Text style={styles.countLabel}>Nhóm bạn</Text>
+                <Text style={styles.countLabel}>{tr("Nhóm bạn", "Friends")}</Text>
               </View>
             </View>
 
             <Text style={styles.firstShootHeading}>
-              Buổi chụp đầu · {OCCASION_CARDS[occasionIdx].title}
+              {tr("Buổi chụp đầu", "First shoot")} · {getOccasionCards()[occasionIdx].title}
             </Text>
             <View style={styles.pickedRow}>
               {pickedPoses.map((p, idx) => (
@@ -1651,7 +1614,7 @@ export default function OnboardingScreen() {
           </View>
 
           <Pressable style={styles.darkCtaBtn} onPress={() => setStep(13)}>
-            <Text style={styles.darkCtaText}>Tiếp tục</Text>
+            <Text style={styles.darkCtaText}>{tr("Tiếp tục", "Continue")}</Text>
           </Pressable>
         </Animated.View>
       )}
@@ -2118,32 +2081,6 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 13.5,
     color: OB.muted,
-  },
-  downloadsText: {
-    fontSize: 13,
-    fontWeight: "600",
-    color: OB.muted,
-    textAlign: "center",
-    marginBottom: 8,
-  },
-  reviewBox: {
-    width: "100%",
-    backgroundColor: "#FFFFFF",
-    borderRadius: 18,
-    padding: 16,
-    borderWidth: 1,
-    borderColor: OB.border,
-  },
-  reviewQuote: {
-    fontSize: 13.5,
-    lineHeight: 19,
-    color: OB.ink,
-  },
-  reviewAuthor: {
-    fontSize: 12,
-    fontWeight: "600",
-    color: OB.wine,
-    marginTop: 8,
   },
 
   // Steps 8-11: Your Studio 1/4 - 4/4

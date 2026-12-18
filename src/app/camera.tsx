@@ -36,7 +36,8 @@ import {
   type RingLightColor,
 } from '@/context/AppStateContext';
 import { useSubscription } from '@/context/SubscriptionContext';
-import { POSES, type PoseItem } from '@/data/poses';
+import { getPoses, type PoseItem } from '@/data/poses';
+import { tr } from '@/i18n';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 const OPACITY_SLIDER_WIDTH = 120;
@@ -85,7 +86,7 @@ export default function CameraScreen() {
   const [cameraReady, setCameraReady] = useState(false);
 
   const initialPose = useMemo(
-    () => POSES.find((p) => p.id === poseId) ?? POSES[0],
+    () => getPoses().find((p) => p.id === poseId) ?? getPoses()[0],
     [poseId]
   );
 
@@ -484,7 +485,7 @@ export default function CameraScreen() {
                   !customOverlayUri && overlayMode === 'ghost' && styles.modePillTextActive,
                 ]}
               >
-                Ma-nơ-canh
+                {tr('Ma-nơ-canh', 'Mannequin')}
               </Text>
             </Pressable>
             <Pressable
@@ -500,7 +501,7 @@ export default function CameraScreen() {
                   !customOverlayUri && overlayMode === 'outline' && styles.modePillTextActive,
                 ]}
               >
-                Viền nét
+                {tr('Viền nét', 'Outline')}
               </Text>
             </Pressable>
           </View>
@@ -555,7 +556,7 @@ export default function CameraScreen() {
         {/* Quick Pose Switcher Tray */}
         <FlatList
           horizontal
-          data={POSES.slice(0, 30)}
+          data={getPoses().slice(0, 30)}
           keyExtractor={(item) => item.id}
           showsHorizontalScrollIndicator={false}
           contentContainerStyle={styles.trayList}
@@ -623,7 +624,7 @@ export default function CameraScreen() {
                   timerMode > 0 && { color: COLORS.roseBright },
                 ]}
               >
-                {timerMode === 0 ? 'Tắt' : `${timerMode}s`}
+                {timerMode === 0 ? tr('Tắt', 'Off') : `${timerMode}s`}
               </Text>
             </Pressable>
           </View>
