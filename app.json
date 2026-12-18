@@ -10,7 +10,7 @@
     "backgroundColor": "#0B0B0B",
     "ios": {
       "bundleIdentifier": "com.pozia.pozia",
-      "buildNumber": "3",
+      "buildNumber": "4",
       "supportsTablet": false,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,

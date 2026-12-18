@@ -455,15 +455,9 @@ export default function OnboardingScreen() {
     }
   }, [step, buildPct]);
 
-  // Step 13 (Paywall): Reveal close X after 5 seconds
+  // Step 13 (Paywall): Reveal close X immediately (0s delay)
   useEffect(() => {
-    if (step !== 13) {
-      setShowPaywallClose(false);
-      return;
-    }
-    setShowPaywallClose(false);
-    const t = setTimeout(() => setShowPaywallClose(true), 5000);
-    return () => clearTimeout(t);
+    setShowPaywallClose(step === 13);
   }, [step]);
 
   const finishOnboarding = async () => {

@@ -39,3 +39,10 @@ Docs: https://docs.expo.dev/eas/index.md
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+
+## Local Muse Image API
+
+When generating or editing images locally (e.g., App Store screenshots, pose/onboarding assets):
+- Local `muse2api` server runs at `http://127.0.0.1:18610` (from `/home/linh/Documents/Distribute/museAPI-video`).
+- Endpoint: `POST http://127.0.0.1:18610/v1/images/generations` with `model: "muse-image"`, `aspect_ratio`, `prompt`, optional `images` (base64 data URIs), and `Authorization: Bearer <MUSE_KEY>`.
+- Read `MUSE_KEY` from `/home/linh/Documents/Distribute/museAPI-video/server/.env` (never hardcode or commit the key).

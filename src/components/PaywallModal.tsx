@@ -54,7 +54,7 @@ export function PaywallModal({
   } = useSubscription();
   const [selectedPlan, setSelectedPlan] = useState<PlanId>("yearly");
   const [statusMessage, setStatusMessage] = useState<string | null>(null);
-  const [showClose, setShowClose] = useState(false);
+  const [showClose, setShowClose] = useState(true);
   const [legalDoc, setLegalDoc] = useState<LegalDocType | null>(null);
 
   useEffect(() => {
@@ -63,9 +63,7 @@ export function PaywallModal({
       setStatusMessage(null);
       return;
     }
-    setShowClose(false);
-    const t = setTimeout(() => setShowClose(true), 5000);
-    return () => clearTimeout(t);
+    setShowClose(true);
   }, [visible]);
 
   const handleUnlock = async () => {
